@@ -1,0 +1,133 @@
+using NUnit.Framework;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.UI;
+using static QuizText;
+
+public class QuizRoomController : MonoBehaviour
+{
+    [Header("Quiz Party Selection")]
+    [SerializeField] private QuizPartySelection _quizPartySelection;
+    private QuizParty _quizPartySelected;
+    public QuizParty QuizPartySelected
+    {
+        get { return _quizPartySelected; }
+        set { _quizPartySelected = value; }
+    }
+
+
+    [Header("Topinfo")]
+    [SerializeField] private TopInfo _topInfo;
+
+
+    [Header("Quiz Type Selection")]
+    [SerializeField] private QuizTypeSelection _quizTypeSelection;
+    private QuizBase _quizBaseSelected;
+
+
+    [Header("Quiz Rooms")]
+    [SerializeField] private RoomQuizText _roomQuizText;
+
+    
+    [HideInInspector] public List<QuizBase> QuizTypeList = new List<QuizBase>();
+
+    private int _quizScore;
+
+    void Awake()
+    {
+        // On active le deuxième écran (index 1) s'il existe.
+        if (Display.displays.Length > 1)
+        {
+            Display.displays[1].Activate();
+        }
+    }
+
+    void Start()
+    {
+        _quizPartySelection.Init();
+    }
+
+    #region QuizParty
+    //Call by the button selection
+    public void SetupQuizParty()
+    {
+        Debug.Log($"Set up du Quiz Party {_quizPartySelected.Name}");
+
+        QuizTypeList = new List<QuizBase>(_quizPartySelected.QuizBase);
+
+        if (_quizPartySelected.ShuffleQuizType)
+            ShuffleList(QuizTypeList);
+
+        _topInfo.Init(_quizPartySelected);
+        _topInfo.UpdateQuizProgression(_quizPartySelected.QuizBase.Count - QuizTypeList.Count, _quizPartySelected.QuizBase.Count);
+        _quizScore = _quizPartySelected.StartingPoint;
+        _topInfo.UpdateScore(_quizScore);
+
+        SetUpQuizSelection();
+    }
+    #endregion
+
+    #region QuizType
+    public void SetUpQuizSelection()
+    {
+        if (QuizTypeList.Count == 0)
+        {
+            //FIN DU QUIZZ
+            Debug.Log("FIN DU QUIZZ");
+            return;
+        }
+
+        _topInfo.UpdateQuizProgression(_quizPartySelected.QuizBase.Count - QuizTypeList.Count, _quizPartySelected.QuizBase.Count);
+        _quizPartySelection.DisplayView(false);
+        _quizTypeSelection.Bind();
+    }
+
+    //Appelé par les boutons pour choisir qu'elle quiz faire.
+    public void SelectQuizType(QuizBase quizBase)
+    {
+        _quizBaseSelected = quizBase;
+
+        _quizTypeSelection.CloseView();
+        SetupQuizType();
+    }
+
+    public void SetupQuizType()
+    {
+        Debug.Log($"Set up du Quiz Type {_quizBaseSelected.Name}");
+
+        QuizTypeList.Remove(_quizBaseSelected);
+        _topInfo.UpdateQuizProgression(_quizPartySelected.QuizBase.Count - QuizTypeList.Count, _quizPartySelected.QuizBase.Count);
+
+        _roomQuizText.SetUpQuiz(_quizBaseSelected);
+    }
+
+    #endregion
+
+    #region QuizData
+    public void RemoveScore()
+    {
+        _quizScore -= _quizPartySelected.PointPerQuestion;
+        _topInfo.UpdateScore(_quizScore);
+    }
+
+
+    #endregion
+
+    #region Utils
+    public void ShuffleList<T>(List<T> list)
+    {
+        for (int i = 0; i < list.Count; i++)
+        {
+            int randomIndex = Random.Range(i, list.Count);
+
+            T temp = list[i];
+            list[i] = list[randomIndex];
+            list[randomIndex] = temp;
+        }
+    }
+    #endregion
+}
+
+//ETAPE
+//Deplacer quiz party selection
+//GIT HUB
