@@ -36,7 +36,7 @@ public class RoomQuizText : MonoBehaviour
         DrawQuestion();
     }
 
-    private void DrawQuestion()
+    public void DrawQuestion()
     {
         if(_quizTextQuestion.Count == 0)
         {
@@ -56,14 +56,19 @@ public class RoomQuizText : MonoBehaviour
         _explanationQuizText.text = question.Explanation;
     }
 
+    private void DisplayAnswer()
+    {
+
+    }
+
     public void CorrectAnswer()
     {
-        DrawQuestion();
+        DisplayAnswer();
     }
 
     public void WrongAnswer()
     {
-        DrawQuestion();
+        DisplayAnswer();
         _quizRoomController.RemoveScore();
     }
 
