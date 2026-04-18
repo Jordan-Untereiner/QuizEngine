@@ -28,7 +28,7 @@ public class QuizRoomController : MonoBehaviour
     [Header("Quiz Rooms")]
     [SerializeField] private RoomQuizText _roomQuizText;
 
-    
+
     [HideInInspector] public List<QuizBase> QuizTypeList = new List<QuizBase>();
 
     private int _quizScore;
@@ -98,7 +98,12 @@ public class QuizRoomController : MonoBehaviour
         QuizTypeList.Remove(_quizBaseSelected);
         _topInfo.UpdateQuizProgression(_quizPartySelected.QuizBase.Count - QuizTypeList.Count, _quizPartySelected.QuizBase.Count);
 
-        _roomQuizText.SetUpQuiz(_quizBaseSelected);
+        switch (_quizBaseSelected)
+        {
+            case QuizText quizText:
+                _roomQuizText.SetUpQuiz(quizText);
+                break;
+        }
     }
 
     #endregion

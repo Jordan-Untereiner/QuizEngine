@@ -6,45 +6,38 @@ using static QuizText;
 public class RoomQuizText : MonoBehaviour
 {
     [SerializeField] private QuizRoomController _quizRoomController;
+    [SerializeField] private RoomQuizTextPlayers _roomQuizTextPlayers;
 
-    [Header ("Quiz Text")]
+    [Header("Quiz Text")]
     [SerializeField] private GameObject _viewQuizText;
     [SerializeField] private TMP_Text _questionQuizText;
     [SerializeField] private TMP_Text _answerQuizText;
     [SerializeField] private TMP_Text _explanationQuizText;
 
     private List<Quiz_Text_Question> _quizTextQuestion = new List<Quiz_Text_Question>();
-    
-    public void SetUpQuiz(QuizBase quizBase)
-    {
-        switch (quizBase)
-        {
-            case QuizText quizText:
-                SetUpQuizText(quizText);
-                break;
-        }
-    }
 
-    private void SetUpQuizText(QuizText quizText)
+    public void SetUpQuiz(QuizText quizText)
     {
         _quizTextQuestion = new List<Quiz_Text_Question>(quizText.questions);
-
         if (quizText.ShuffleList)
             ShuffleList(_quizTextQuestion);
 
         _viewQuizText.SetActive(true);
+        _roomQuizTextPlayers.DisplayView();
+
         DrawQuestion();
     }
 
     public void DrawQuestion()
     {
-        if(_quizTextQuestion.Count == 0)
+        if (_quizTextQuestion.Count == 0)
         {
             _quizRoomController.SetUpQuizSelection();
             _viewQuizText.SetActive(false);
+            _roomQuizTextPlayers.DisplayView(false);
             return;
         }
-
+        _roomQuizTextPlayers.DisplayAnswer(false); //besoin d'attendre la fin de l'anim ?!
         BindQuestion(_quizTextQuestion[0]);
         _quizTextQuestion.RemoveAt(0);
     }
@@ -54,21 +47,18 @@ public class RoomQuizText : MonoBehaviour
         _questionQuizText.text = question.Question;
         _answerQuizText.text = question.Answer;
         _explanationQuizText.text = question.Explanation;
-    }
 
-    private void DisplayAnswer()
-    {
-
+        _roomQuizTextPlayers.BindQuestion(question);
     }
 
     public void CorrectAnswer()
     {
-        DisplayAnswer();
+        _roomQuizTextPlayers.DisplayAnswer();
     }
 
     public void WrongAnswer()
     {
-        DisplayAnswer();
+        _roomQuizTextPlayers.DisplayAnswer();
         _quizRoomController.RemoveScore();
     }
 
