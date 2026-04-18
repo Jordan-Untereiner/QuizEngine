@@ -16,7 +16,7 @@ public class QuizRoomController : MonoBehaviour
     }
 
 
-    [Header("Topinfo")]
+    [Header("Info")]
     [SerializeField] private TopInfo _topInfo;
 
 
@@ -109,7 +109,7 @@ public class QuizRoomController : MonoBehaviour
     #endregion
 
     #region QuizData
-    public void RemoveScore()
+    public void UpdateScore()
     {
         _quizScore -= _quizPartySelected.PointPerQuestion;
         _topInfo.UpdateScore(_quizScore);

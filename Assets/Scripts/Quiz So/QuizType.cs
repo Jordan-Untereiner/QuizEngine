@@ -13,5 +13,5 @@ public class QuizText : QuizBase
         public string Explanation;
     }
 
-    public List<Quiz_Text_Question> questions = new List<Quiz_Text_Question>();
+    public List<Quiz_Text_Question> Questions = new List<Quiz_Text_Question>();
 }

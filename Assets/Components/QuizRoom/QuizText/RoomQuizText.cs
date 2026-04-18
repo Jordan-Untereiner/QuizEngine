@@ -7,6 +7,7 @@ public class RoomQuizText : MonoBehaviour
 {
     [SerializeField] private QuizRoomController _quizRoomController;
     [SerializeField] private RoomQuizTextPlayers _roomQuizTextPlayers;
+    [SerializeField] private HeaderPlayers _headerPlayers;
 
     [Header("Quiz Text")]
     [SerializeField] private GameObject _viewQuizText;
@@ -15,15 +16,20 @@ public class RoomQuizText : MonoBehaviour
     [SerializeField] private TMP_Text _explanationQuizText;
 
     private List<Quiz_Text_Question> _quizTextQuestion = new List<Quiz_Text_Question>();
+    private int _totalQuestion;
 
     public void SetUpQuiz(QuizText quizText)
     {
-        _quizTextQuestion = new List<Quiz_Text_Question>(quizText.questions);
+        _quizTextQuestion = new List<Quiz_Text_Question>(quizText.Questions);
         if (quizText.ShuffleList)
             ShuffleList(_quizTextQuestion);
 
         _viewQuizText.SetActive(true);
         _roomQuizTextPlayers.DisplayView();
+
+        _totalQuestion = _quizTextQuestion.Count;
+        _headerPlayers.Bind(quizText);
+        _headerPlayers.UpdateProgression(1, _totalQuestion);
 
         DrawQuestion();
     }
@@ -32,14 +38,16 @@ public class RoomQuizText : MonoBehaviour
     {
         if (_quizTextQuestion.Count == 0)
         {
-            _quizRoomController.SetUpQuizSelection();
+            _quizRoomController.SetUpQuizSelection(); //retardé pou anim ?
             _viewQuizText.SetActive(false);
             _roomQuizTextPlayers.DisplayView(false);
+            _headerPlayers.DisplayView(false);
             return;
         }
         _roomQuizTextPlayers.DisplayAnswer(false); //besoin d'attendre la fin de l'anim ?!
         BindQuestion(_quizTextQuestion[0]);
         _quizTextQuestion.RemoveAt(0);
+        _headerPlayers.UpdateProgression(_totalQuestion - _quizTextQuestion.Count, _totalQuestion);
     }
 
     private void BindQuestion(Quiz_Text_Question question)
@@ -59,7 +67,7 @@ public class RoomQuizText : MonoBehaviour
     public void WrongAnswer()
     {
         _roomQuizTextPlayers.DisplayAnswer();
-        _quizRoomController.RemoveScore();
+        _quizRoomController.UpdateScore();
     }
 
 
