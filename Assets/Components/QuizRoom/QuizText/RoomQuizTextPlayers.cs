@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using System.Threading;
 using System.Threading.Tasks;
 using TMPro;
 using UnityEngine;
@@ -16,6 +17,7 @@ public class RoomQuizTextPlayers : MonoBehaviour
     [SerializeField] private Animator _animator;
     [SerializeField] private AnimationClip _hideQuestion;
     private bool _firstBind;
+    private bool _waitAnim;
 
     public async void DisplayView(bool display = true)
     {
@@ -37,6 +39,7 @@ public class RoomQuizTextPlayers : MonoBehaviour
         if (!_firstBind)
         {
             await PlayAnimation("HideQuestion", _hideQuestion);
+            Debug.Log("FINI");
         }
         _firstBind = false;
 
@@ -60,14 +63,24 @@ public class RoomQuizTextPlayers : MonoBehaviour
 
         if (clip != null)
         {
-            // On attend le début effectif de l'animation
-            while (_animator.IsInTransition(0))
+            _waitAnim = false;
+
+            //float timeOut = clip.length + 0.5f; // Marge de sécurité
+            //float timer = 0;
+
+            //while (!_waitAnim && timer < timeOut)
+            while (!_waitAnim)
             {
                 await Task.Yield();
+                //timer += Time.deltaTime;
             }
 
-            // On attend la durée du clip
-            await Task.Delay(System.TimeSpan.FromSeconds(clip.length + 0.05f));
+            _waitAnim = false;
         }
+    }
+
+    public void EndAnimationTrigger()
+    {
+        _waitAnim = true;
     }
 }
