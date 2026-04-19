@@ -1,5 +1,3 @@
-using System.Collections.Generic;
-using System.Threading;
 using System.Threading.Tasks;
 using TMPro;
 using UnityEngine;
@@ -11,11 +9,11 @@ public class RoomQuizTextPlayers : MonoBehaviour
     [SerializeField] private GameObject _view;
     [SerializeField] private TMP_Text _questionQuizText;
     [SerializeField] private TMP_Text _answerQuizText;
-    [SerializeField] private GameObject _answerParent;
 
     [Header("Animation")]
     [SerializeField] private Animator _animator;
     [SerializeField] private AnimationClip _hideQuestion;
+    [SerializeField] private FeedbackAnswer _feedbackAnswer;
     private bool _firstBind;
     private bool _waitAnim;
 
@@ -24,10 +22,10 @@ public class RoomQuizTextPlayers : MonoBehaviour
         if (display)
         {
             _firstBind = true;
-            //Anim intro
         }
         else
         {
+            DisplayAnswer(false);
             await PlayAnimation("HideQuestion", _hideQuestion);
         }
 
@@ -39,25 +37,43 @@ public class RoomQuizTextPlayers : MonoBehaviour
         if (!_firstBind)
         {
             await PlayAnimation("HideQuestion", _hideQuestion);
-            Debug.Log("FINI");
         }
         _firstBind = false;
 
         _questionQuizText.text = question.Question;
         _answerQuizText.text = question.Answer;
 
-        await PlayAnimation("DisplayQuestion");
+        PlayAnimation("DisplayQuestion");
     }
 
     public void DisplayAnswer(bool display = true)
     {
-        //anim if true and if false
-        _answerParent.SetActive(display);
+        if (!display)
+            _feedbackAnswer.HideAnswerFeedback();
+
+        PlayAnimation(display ? "DisplayAnswer" : "HideAnswer");
+    }
+
+    public void AnswerFeedback(bool isCorrect)
+    {
+        if (isCorrect)
+        {
+            _feedbackAnswer.DisplayCorrectFeedback();
+        }
+        else
+        {
+            _feedbackAnswer.DisplayWrongFeedback();
+        }
     }
 
     //------------------------------------Animation--------------------------------------------
 
-    private async Task PlayAnimation(string triggerName, AnimationClip clip = null)
+    private void PlayAnimation(string triggerName)
+    {
+        _animator.SetTrigger(triggerName);
+    }
+
+    private async Task PlayAnimation(string triggerName, AnimationClip clip)
     {
         _animator.SetTrigger(triggerName);
 

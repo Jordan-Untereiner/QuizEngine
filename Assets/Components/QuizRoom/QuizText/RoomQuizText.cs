@@ -44,7 +44,12 @@ public class RoomQuizText : MonoBehaviour
             _headerPlayers.DisplayView(false);
             return;
         }
-        _roomQuizTextPlayers.DisplayAnswer(false); //besoin d'attendre la fin de l'anim ?!
+
+        if (_quizTextQuestion.Count != _totalQuestion)
+        {
+            _roomQuizTextPlayers.DisplayAnswer(false);
+        }
+
         BindQuestion(_quizTextQuestion[0]);
         _quizTextQuestion.RemoveAt(0);
         _headerPlayers.UpdateProgression(_totalQuestion - _quizTextQuestion.Count, _totalQuestion);
@@ -62,11 +67,13 @@ public class RoomQuizText : MonoBehaviour
     public void CorrectAnswer()
     {
         _roomQuizTextPlayers.DisplayAnswer();
+        _roomQuizTextPlayers.AnswerFeedback(true);
     }
 
     public void WrongAnswer()
     {
         _roomQuizTextPlayers.DisplayAnswer();
+        _roomQuizTextPlayers.AnswerFeedback(false);
         _quizRoomController.UpdateScore();
     }
 
