@@ -16,6 +16,7 @@ public class RoomQuizText : MonoBehaviour
     [SerializeField] private TMP_Text _explanationQuizText;
 
     private List<Quiz_Text_Question> _quizTextQuestion = new List<Quiz_Text_Question>();
+    private int _questionIndex;
     private int _totalQuestion;
 
     public void SetUpQuiz(QuizText quizText)
@@ -24,19 +25,21 @@ public class RoomQuizText : MonoBehaviour
         if (quizText.ShuffleList)
             ShuffleList(_quizTextQuestion);
 
+        _questionIndex = 0;
+        _totalQuestion = _quizTextQuestion.Count;
+
         _viewQuizText.SetActive(true);
         _roomQuizTextPlayers.DisplayView();
 
-        _totalQuestion = _quizTextQuestion.Count;
         _headerPlayers.Bind(quizText);
-        _headerPlayers.UpdateProgression(1, _totalQuestion);
+        _headerPlayers.UpdateProgression(_questionIndex, _totalQuestion);
 
         DrawQuestion();
     }
 
     public void DrawQuestion()
     {
-        if (_quizTextQuestion.Count == 0)
+        if (_questionIndex >= _totalQuestion)
         {
             _quizRoomController.SetUpQuizSelection(); //retardé pou anim ?
             _viewQuizText.SetActive(false);
@@ -45,14 +48,10 @@ public class RoomQuizText : MonoBehaviour
             return;
         }
 
-        if (_quizTextQuestion.Count != _totalQuestion)
-        {
-            _roomQuizTextPlayers.DisplayAnswer(false);
-        }
+        BindQuestion(_quizTextQuestion[_questionIndex]);
+        _headerPlayers.UpdateProgression(_questionIndex, _totalQuestion);
 
-        BindQuestion(_quizTextQuestion[0]);
-        _quizTextQuestion.RemoveAt(0);
-        _headerPlayers.UpdateProgression(_totalQuestion - _quizTextQuestion.Count, _totalQuestion);
+        _questionIndex++;
     }
 
     private void BindQuestion(Quiz_Text_Question question)

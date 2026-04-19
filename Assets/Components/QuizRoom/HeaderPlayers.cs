@@ -24,6 +24,6 @@ public class HeaderPlayers : MonoBehaviour
 
     public void UpdateProgression(int progression, int total)
     {
-        _quizProgression.text = $"{progression}/{total}";
+        _quizProgression.text = $"{progression + 1}/{total}";
     }
 }

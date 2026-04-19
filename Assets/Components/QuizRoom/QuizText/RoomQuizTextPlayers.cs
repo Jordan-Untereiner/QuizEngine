@@ -36,6 +36,7 @@ public class RoomQuizTextPlayers : MonoBehaviour
     {
         if (!_firstBind)
         {
+            DisplayAnswer(false);
             await PlayAnimation("HideQuestion", _hideQuestion);
         }
         _firstBind = false;
