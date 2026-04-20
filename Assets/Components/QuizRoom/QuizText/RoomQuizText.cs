@@ -14,6 +14,8 @@ public class RoomQuizText : MonoBehaviour
     [SerializeField] private TMP_Text _questionQuizText;
     [SerializeField] private TMP_Text _answerQuizText;
     [SerializeField] private TMP_Text _explanationQuizText;
+    [SerializeField] private GameObject _bottomCorrectWrong;
+    [SerializeField] private GameObject _bottomNextQuestion;
 
     private List<Quiz_Text_Question> _quizTextQuestion = new List<Quiz_Text_Question>();
     private int _questionIndex;
@@ -52,6 +54,9 @@ public class RoomQuizText : MonoBehaviour
         _headerPlayers.UpdateProgression(_questionIndex, _totalQuestion);
 
         _questionIndex++;
+
+        _bottomCorrectWrong.SetActive(true);
+        _bottomNextQuestion.SetActive(false);
     }
 
     private void BindQuestion(Quiz_Text_Question question)
@@ -67,6 +72,9 @@ public class RoomQuizText : MonoBehaviour
     {
         _roomQuizTextPlayers.DisplayAnswer();
         _roomQuizTextPlayers.AnswerFeedback(true);
+
+        _bottomCorrectWrong.SetActive(false);
+        _bottomNextQuestion.SetActive(true);
     }
 
     public void WrongAnswer()
@@ -74,6 +82,9 @@ public class RoomQuizText : MonoBehaviour
         _roomQuizTextPlayers.DisplayAnswer();
         _roomQuizTextPlayers.AnswerFeedback(false);
         _quizRoomController.UpdateScore();
+
+        _bottomCorrectWrong.SetActive(false);
+        _bottomNextQuestion.SetActive(true);
     }
 
 
