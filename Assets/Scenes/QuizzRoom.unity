@@ -4215,6 +4215,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1067246850}
   - component: {fileID: 1067246851}
+  - component: {fileID: 1067246852}
   m_Layer: 5
   m_Name: Header
   m_TagString: Untagged
@@ -4255,8 +4256,31 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _view: {fileID: 588697132}
+  _animator: {fileID: 1067246852}
   _quizName: {fileID: 1755168971}
   _quizProgression: {fileID: 1636162380}
+--- !u!95 &1067246852
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1067246849}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 5299a907b2ece144f9c2b017e7ac67bd, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &1132694225
 GameObject:
   m_ObjectHideFlags: 0
