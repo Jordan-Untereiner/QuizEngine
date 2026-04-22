@@ -10,15 +10,15 @@ public class QuizTypeSelectionPlayer : MonoBehaviour
     public void DisplayView(bool display = true)
     {
         _view.SetActive(display);
-    }
 
-    public void BindQuiz(QuizBase quizBase)
-    {
         foreach (Transform child in _quizTypeContent)
         {
             Destroy(child.gameObject);
         }
+    }
 
+    public void BindQuiz(QuizBase quizBase)
+    {
         QuizTypeElement newQuizTypeElement = Instantiate(_quizTypeElement, _quizTypeContent);
         newQuizTypeElement.BindPlayer(quizBase);
     }

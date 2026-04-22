@@ -15,6 +15,7 @@ MonoBehaviour:
   _name: Qui l'a dit ?
   _icon: {fileID: 21300000, guid: a6f4efdc6c7ac1e4abbe3730478c6748, type: 3}
   _shuffleList: 1
+  _colorPalette: {fileID: 11400000, guid: 248f5dc05bc897442b6c338d3b72b9d0, type: 2}
   Questions:
   - Question: 'aaa qs qsd qsdqs dqzrf qsq sdqs dqsd qsd qsd '
     Answer: aa

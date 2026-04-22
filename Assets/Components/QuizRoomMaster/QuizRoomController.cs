@@ -77,8 +77,10 @@ public class QuizRoomController : MonoBehaviour
             return;
         }
 
-        _topInfo.UpdateQuizProgression(_quizPartySelected.QuizBase.Count - QuizTypeList.Count, _quizPartySelected.QuizBase.Count);
         _quizPartySelection.DisplayView(false);
+        _quizTypeSelection.DisplayView(true);
+
+        _topInfo.UpdateQuizProgression(_quizPartySelected.QuizBase.Count - QuizTypeList.Count, _quizPartySelected.QuizBase.Count);
         _quizTypeSelection.Bind();
     }
 
@@ -87,7 +89,7 @@ public class QuizRoomController : MonoBehaviour
     {
         _quizBaseSelected = quizBase;
 
-        _quizTypeSelection.CloseView();
+        _quizTypeSelection.DisplayView(false);
         SetupQuizType();
     }
 

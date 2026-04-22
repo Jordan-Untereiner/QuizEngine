@@ -10,6 +10,12 @@ public class QuizTypeSelection : MonoBehaviour
     [SerializeField] private Transform _quizTypeContent;
     [SerializeField] private QuizTypeElement _quizTypeElement;
 
+    public void DisplayView(bool display = true)
+    {
+        _view.SetActive(display);
+        _quizTypeSelectionPlayer.DisplayView(display);
+    }
+
     public void Bind()
     {
         foreach(Transform child in _quizTypeContent)
@@ -30,10 +36,5 @@ public class QuizTypeSelection : MonoBehaviour
         }
 
         _view.SetActive(true);
-    }
-
-    public void CloseView()
-    {
-        _view.SetActive(false);
     }
 }

@@ -170,6 +170,7 @@ MonoBehaviour:
   _button: {fileID: 6947051256289880327}
   _text: {fileID: 7318942014646400755}
   _icon: {fileID: 4821502698074202306}
+  _background: {fileID: 7131283101358200898}
 --- !u!114 &6947051256289880327
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -409,7 +410,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0.3964934, g: 0.71620977, b: 0.8490566, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 0

@@ -7,6 +7,7 @@ public class QuizTypeElement : MonoBehaviour
     [SerializeField] private Button _button;
     [SerializeField] private TMP_Text _text;
     [SerializeField] private Image _icon;
+    [SerializeField] private Image _background;
 
     private bool _isMaster;
 
@@ -40,6 +41,8 @@ public class QuizTypeElement : MonoBehaviour
             _icon.gameObject.SetActive(true);
             _icon.sprite = quizBase.Icon;
         }
+
+        _background.color = quizBase.ThemeColor;
     }
 
     private void OnDestroy()
