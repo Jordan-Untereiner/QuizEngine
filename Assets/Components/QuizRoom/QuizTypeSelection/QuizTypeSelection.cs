@@ -3,6 +3,7 @@ using UnityEngine;
 public class QuizTypeSelection : MonoBehaviour
 {
     [SerializeField] private QuizRoomController _quizRoomController;
+    [SerializeField] private QuizTypeSelectionPlayer _quizTypeSelectionPlayer;
 
     [Header("Quiz Type Selection")]
     [SerializeField] private GameObject _view;
@@ -21,7 +22,10 @@ public class QuizTypeSelection : MonoBehaviour
             if (i < _quizRoomController.QuizTypeList.Count)
             {
                 QuizTypeElement newQuizTypeElement = Instantiate(_quizTypeElement, _quizTypeContent);
-                newQuizTypeElement.Bind(_quizRoomController.QuizTypeList[i], _quizRoomController);
+                QuizBase quizBase = _quizRoomController.QuizTypeList[i];
+                newQuizTypeElement.BindMaster(quizBase, _quizRoomController);
+
+                _quizTypeSelectionPlayer.BindQuiz(quizBase);
             }
         }
 

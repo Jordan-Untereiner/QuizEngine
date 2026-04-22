@@ -14,9 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _name: V Team
   _startingPoint: 200
+  _pointPerQuestion: 1
   _shuffleQuizType: 1
   _nbQuizTypeDraw: 3
   _quizBase:
   - {fileID: 11400000, guid: dce85c5335423d045b8a0c065e22d46a, type: 2}
   - {fileID: 11400000, guid: dce85c5335423d045b8a0c065e22d46a, type: 2}
-  - {fileID: 11400000, guid: dce85c5335423d045b8a0c065e22d46a, type: 2}
+  - {fileID: 11400000, guid: 5fcc4a0c8eb3a0149b0cf49713caa8c3, type: 2}
