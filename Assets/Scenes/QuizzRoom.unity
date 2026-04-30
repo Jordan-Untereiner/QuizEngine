@@ -4542,6 +4542,7 @@ MonoBehaviour:
   _view: {fileID: 639213356}
   _quizTypeContent: {fileID: 799136106}
   _quizTypeElement: {fileID: 2772738178088750662, guid: d9a5230ece9834749974750ac5c6afea, type: 3}
+  _horizontalLayoutGroup: {fileID: 799136107}
 --- !u!1 &851804970
 GameObject:
   m_ObjectHideFlags: 0

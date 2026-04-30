@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 
 public class QuizTypeSelection : MonoBehaviour
@@ -18,23 +19,37 @@ public class QuizTypeSelection : MonoBehaviour
 
     public void Bind()
     {
-        foreach(Transform child in _quizTypeContent)
+        foreach (Transform child in _quizTypeContent)
         {
             Destroy(child.gameObject);
         }
 
-        for (int i = 0; i < _quizRoomController.QuizPartySelected.NbQuizTypeDraw; i++)
+        for (int index = 0; index < _quizRoomController.QuizPartySelected.NbQuizTypeDraw; index++)
         {
-            if (i < _quizRoomController.QuizTypeList.Count)
+            if (index < _quizRoomController.QuizTypeList.Count)
             {
                 QuizTypeElement newQuizTypeElement = Instantiate(_quizTypeElement, _quizTypeContent);
-                QuizBase quizBase = _quizRoomController.QuizTypeList[i];
-                newQuizTypeElement.BindMaster(quizBase, _quizRoomController);
+                QuizBase quizBase = _quizRoomController.QuizTypeList[index];
+                newQuizTypeElement.BindMaster(quizBase, index, this);
 
-                _quizTypeSelectionPlayer.BindQuiz(quizBase);
+                _quizTypeSelectionPlayer.BindQuiz(quizBase, index);
             }
         }
 
         _view.SetActive(true);
+    }
+
+    public void SelectQuizType(int index, QuizBase quizBase)
+    {
+        _quizTypeSelectionPlayer.SelectQuizAnim(index);
+
+        StartCoroutine(WaitAndSelect(10.0f, quizBase)); // Tempo anim selection
+    }
+
+    private IEnumerator WaitAndSelect(float seconds, QuizBase quizBase)
+    {
+        yield return new WaitForSeconds(seconds);
+
+        _quizRoomController.SelectQuizType(quizBase);
     }
 }

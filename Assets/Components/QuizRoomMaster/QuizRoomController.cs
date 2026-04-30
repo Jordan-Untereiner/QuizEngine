@@ -136,5 +136,7 @@ public class QuizRoomController : MonoBehaviour
 }
 
 //ETAPE
-//Deplacer quiz party selection
-//GIT HUB
+//Intégrer l'UI de selection de quiz (inclure la vie).
+//Animation in et out de l'écrand.
+//Lorsque je lance l'animation de selection de quizType, lancer le out du screen.
+//Puis voir pour ajouter nom du quiz select.
