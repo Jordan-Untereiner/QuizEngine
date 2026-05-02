@@ -12,38 +12,45 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f22abb7d68297ce4fb72597365b36d5d, type: 3}
   m_Name: Musique
   m_EditorClassIdentifier: 
-  _name: Qui l'a dit ?
-  _icon: {fileID: 21300000, guid: 5d47796b5db923341a1db6cdd9a3d557, type: 3}
+  _name: Musique
+  _icon: {fileID: 21300000, guid: 3659859df60197142a1d600e6bcce026, type: 3}
   _shuffleList: 1
   _colorPalette: {fileID: 11400000, guid: 248f5dc05bc897442b6c338d3b72b9d0, type: 2}
   Questions:
-  - Question: a
-    Answer: a
+  - Question: "De qui \xE9tais compos\xE9 les Beatles ?"
+    Answer: John Lennon, Paul McCartney, George Harrison et Ringo Starr
     Explanation: 
-  - Question: a
-    Answer: a
+  - Question: "Quel instrument \xE0 cordes poss\xE8de un corps en forme de poire
+      et est l'anc\xEAtre de la guitare ?"
+    Answer: Luth
     Explanation: 
-  - Question: a
-    Answer: a
+  - Question: "Qui est surnomm\xE9 \"Le Roi de la Pop\" ?"
+    Answer: Michael Jackson
     Explanation: 
-  - Question: a
-    Answer: a
+  - Question: Combien y a-t-il de notes de musique de base dans une gamme majeure
+      ?
+    Answer: "Il y en a 7 : Do, R\xE9, Mi, Fa, Sol, La, Si."
+    Explanation: "La huiti\xE8me note (l'octave) est la r\xE9p\xE9tition de la premi\xE8re
+      note \xE0 une fr\xE9quence plus haute."
+  - Question: "Quel compositeur classique est devenu sourd \xE0 la fin de sa vie
+      tout en continuant \xE0 composer ?"
+    Answer: Ludwig van Beethoven
     Explanation: 
-  - Question: a
-    Answer: a
+  - Question: "Quel genre musical est n\xE9 dans les communaut\xE9s afro-am\xE9ricaines
+      de La Nouvelle-Orl\xE9ans au d\xE9but du XXe si\xE8cle ?"
+    Answer: Jazz
     Explanation: 
-  - Question: a
-    Answer: a
+  - Question: "Dans quel pays est n\xE9 le mouvement musical \"Reggae\" ?"
+    Answer: "Jama\xEFque"
     Explanation: 
-  - Question: a
-    Answer: a
+  - Question: Comment appelle-t-on la personne qui dirige un orchestre symphonique
+      ?
+    Answer: "Chef d\u2019orchestre"
     Explanation: 
-  - Question: a
-    Answer: a
+  - Question: "Quel instrument est souvent appel\xE9 \"le roi des instruments\" en
+      raison de sa taille et de sa puissance ?"
+    Answer: "L\u2019Orgue"
     Explanation: 
-  - Question: a
-    Answer: a
-    Explanation: 
-  - Question: a
-    Answer: a
+  - Question: Quel est l'instrument le plus aigu de la famille des cuivres ?
+    Answer: Trompette
     Explanation: 

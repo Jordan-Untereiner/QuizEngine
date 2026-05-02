@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f22abb7d68297ce4fb72597365b36d5d, type: 3}
+  m_Name: Cultur_G
+  m_EditorClassIdentifier: 
+  _name: Cultur G
+  _icon: {fileID: 21300000, guid: 4737c5ec3046f8842a1ae853ace5b174, type: 3}
+  _shuffleList: 1
+  _colorPalette: {fileID: 11400000, guid: 248f5dc05bc897442b6c338d3b72b9d0, type: 2}
+  Questions:
+  - Question: Quel est le plus petit pays du monde ?
+    Answer: Le Vatican
+    Explanation: 
+  - Question: Quel fleuve traverse Londres ?
+    Answer: La Tamise
+    Explanation: 
+  - Question: "En quelle ann\xE9e a eu lieu la chute du mur de Berlin ?"
+    Answer: 1989
+    Explanation: 
+  - Question: "Qui \xE9tait le pr\xE9sident des \xC9tats-Unis pendant la majeure
+      partie de la Seconde Guerre mondiale ?"
+    Answer: Franklin D. Roosevelt
+    Explanation: 
+  - Question: Quel est le symbole chimique de l'Or ?
+    Answer: Au
+    Explanation: 
+  - Question: "Quelle plan\xE8te du syst\xE8me solaire est surnomm\xE9e la \"plan\xE8te
+      rouge\" ?"
+    Answer: Mars
+    Explanation: 
+  - Question: "Quel c\xE9l\xE8bre peintre est l'auteur de \"La Nuit \xE9toil\xE9e\""
+    Answer: Vincent van Gogh
+    Explanation: 
+  - Question: "Quel instrument de musique poss\xE8de 88 touches ?"
+    Answer: Le piano
+    Explanation: 
+  - Question: "Combien de joueurs composent une \xE9quipe de basket-ball sur le terrain
+      ?"
+    Answer: 5
+    Explanation: 
+  - Question: "Quel est le nom du c\xE9l\xE8bre d\xE9tective belge cr\xE9\xE9 par
+      Agatha Christie ?"
+    Answer: Hercule Poirot.
+    Explanation: 
