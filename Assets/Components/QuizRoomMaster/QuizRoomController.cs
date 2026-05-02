@@ -15,6 +15,8 @@ public class QuizRoomController : MonoBehaviour
         set { _quizPartySelected = value; }
     }
 
+    [SerializeField] private GameObject _quizEngineText;
+
 
     [Header("Info")]
     [SerializeField] private TopInfo _topInfo;
@@ -52,6 +54,8 @@ public class QuizRoomController : MonoBehaviour
     public void SetupQuizParty()
     {
         Debug.Log($"Set up du Quiz Party {_quizPartySelected.Name}");
+
+        _quizEngineText.SetActive(false);
 
         QuizTypeList = new List<QuizBase>(_quizPartySelected.QuizBase);
 
