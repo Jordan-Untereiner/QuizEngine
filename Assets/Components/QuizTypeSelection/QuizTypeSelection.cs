@@ -14,6 +14,7 @@ public class QuizTypeSelection : MonoBehaviour
     public void DisplayView(bool display = true)
     {
         _view.SetActive(display);
+        //_quizTypeSelectionPlayer.NewScore = _quizRoomController.QuizScore;
         _quizTypeSelectionPlayer.DisplayView(display);
     }
 
@@ -32,22 +33,41 @@ public class QuizTypeSelection : MonoBehaviour
                 QuizBase quizBase = _quizRoomController.QuizTypeList[index];
                 newQuizTypeElement.BindMaster(quizBase, index, this);
 
-                _quizTypeSelectionPlayer.BindQuiz(quizBase, index);
+                _quizTypeSelectionPlayer.AddQuizToQueu(quizBase, index);
             }
         }
 
+        _quizTypeSelectionPlayer.BindName(_quizRoomController.QuizPartySelected);
         _view.SetActive(true);
     }
 
+    //Appelé par les boutons pour choisir qu'elle quiz faire.
     public void SelectQuizType(int index, QuizBase quizBase)
     {
-        _quizTypeSelectionPlayer.SelectQuizAnim(index);
+        _quizTypeSelectionPlayer.SelectQuizAnim(index, quizBase.Name);
 
-        StartCoroutine(WaitAndSelect(10.0f, quizBase)); // Tempo anim selection
+        StartCoroutine(WaitAndSelect(5.0f, quizBase)); // Tempo anim selection
+    }
+
+    public void UpdateQuizProgression(int progression, int totalQuiz)
+    {
+        _quizTypeSelectionPlayer.UpdateProgression(progression, totalQuiz);
+    }
+
+    public void SetDefaultScore(int defaultScore)
+    {
+        _quizTypeSelectionPlayer.SetDefaultScore(defaultScore);
+    }
+
+    public void UpdateScore(int score)
+    {
+        _quizTypeSelectionPlayer.UpdateScore(score);
     }
 
     private IEnumerator WaitAndSelect(float seconds, QuizBase quizBase)
     {
+        _quizTypeSelectionPlayer.DisplaySelectedQuizName();
+
         yield return new WaitForSeconds(seconds);
 
         _quizRoomController.SelectQuizType(quizBase);

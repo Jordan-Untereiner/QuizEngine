@@ -23,6 +23,6 @@ public class TopInfo : MonoBehaviour
 
     public void UpdateScore(int score)
     {
-        _score.text = $"{score}<3";
+        _score.text = $"{score}<sprite name=heart>";
     }
 }

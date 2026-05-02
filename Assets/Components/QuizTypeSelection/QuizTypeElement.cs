@@ -13,7 +13,6 @@ public class QuizTypeElement : MonoBehaviour
 
     [Header("Animation")]
     [SerializeField] private Animator _animator;
-    [SerializeField] private AnimationClip _appear;
     private string _appearTrigger = "Appear";
     private string _hideTrigger = "Hide";
 
@@ -67,7 +66,7 @@ public class QuizTypeElement : MonoBehaviour
 
     public void StartQuizAnim()
     {
-        StartCoroutine(AnimateToCenter(this.transform));
+       StartCoroutine(AnimateToCenter(this.transform));
     }
 
     private IEnumerator PlayAnimWithDelay(string trigger, float delay = 0)
@@ -82,25 +81,45 @@ public class QuizTypeElement : MonoBehaviour
 
     private IEnumerator AnimateToCenter(Transform target)
     {
+        // --- PHASE 1 : Aller au centre ---
         Vector3 startPos = target.localPosition;
-        Vector3 endPos = new Vector3(0,300,0);
+        Vector3 centerPos = new Vector3(0, 300, 0);
         Vector3 startScale = target.localScale;
         Vector3 endScale = Vector3.one * 1.5f;
 
         float elapsed = 0f;
         float duration = 0.5f;
 
+        yield return new WaitForSeconds(0.5f);
+
         while (elapsed < duration)
         {
             elapsed += Time.deltaTime;
-            float t = elapsed / duration;
+            float t = Mathf.SmoothStep(0, 1, elapsed / duration);
 
-            // Un petit lissage pour faire plus "pro"
-            float curve = Mathf.SmoothStep(0, 1, t);
+            target.localPosition = Vector3.Lerp(startPos, centerPos, t);
+            target.localScale = Vector3.Lerp(startScale, endScale, t);
+            yield return null;
+        }
 
-            target.localPosition = Vector3.Lerp(startPos, endPos, curve);
-            target.localScale = Vector3.Lerp(startScale, endScale, curve);
+        // On s'assure d'être pile au centre à la fin de la boucle
+        target.localPosition = centerPos;
 
+        // --- PHASE 2 : Attendre 3 secondes au centre ---
+        yield return new WaitForSeconds(3.0f);
+
+        // --- PHASE 3 : Sortir vers la gauche ---
+        Vector3 exitPos = new Vector3(-1500, 300, 0); // -1500 pour être sûr de sortir de l'écran
+        elapsed = 0f;
+        float exitDuration = 0.4f; // Sortie un peu plus rapide
+
+        while (elapsed < exitDuration)
+        {
+            elapsed += Time.deltaTime;
+            // On peut utiliser une autre courbe pour la sortie, comme une accélération
+            float t = (elapsed / exitDuration) * (elapsed / exitDuration);
+
+            target.localPosition = Vector3.Lerp(centerPos, exitPos, t);
             yield return null;
         }
     }

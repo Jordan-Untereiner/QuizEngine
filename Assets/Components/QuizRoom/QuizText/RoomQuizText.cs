@@ -81,7 +81,7 @@ public class RoomQuizText : MonoBehaviour
     {
         _roomQuizTextPlayers.DisplayAnswer();
         _roomQuizTextPlayers.AnswerFeedback(false);
-        _quizRoomController.UpdateScore();
+        _quizRoomController.UpdateScore(-_quizRoomController.QuizPartySelected.PointPerQuestion);
 
         _bottomCorrectWrong.SetActive(false);
         _bottomNextQuestion.SetActive(true);

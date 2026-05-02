@@ -61,6 +61,7 @@ public class QuizRoomController : MonoBehaviour
         _topInfo.Init(_quizPartySelected);
         _topInfo.UpdateQuizProgression(_quizPartySelected.QuizBase.Count - QuizTypeList.Count, _quizPartySelected.QuizBase.Count);
         _quizScore = _quizPartySelected.StartingPoint;
+        _quizTypeSelection.SetDefaultScore(_quizPartySelected.StartingPoint);
         _topInfo.UpdateScore(_quizScore);
 
         SetUpQuizSelection();
@@ -81,10 +82,10 @@ public class QuizRoomController : MonoBehaviour
         _quizTypeSelection.DisplayView(true);
 
         _topInfo.UpdateQuizProgression(_quizPartySelected.QuizBase.Count - QuizTypeList.Count, _quizPartySelected.QuizBase.Count);
+        _quizTypeSelection.UpdateQuizProgression(_quizPartySelected.QuizBase.Count - QuizTypeList.Count, _quizPartySelected.QuizBase.Count);
         _quizTypeSelection.Bind();
     }
 
-    //Appelé par les boutons pour choisir qu'elle quiz faire.
     public void SelectQuizType(QuizBase quizBase)
     {
         _quizBaseSelected = quizBase;
@@ -111,9 +112,10 @@ public class QuizRoomController : MonoBehaviour
     #endregion
 
     #region QuizData
-    public void UpdateScore()
+    public void UpdateScore(int scorePoint)
     {
-        _quizScore -= _quizPartySelected.PointPerQuestion;
+        _quizScore += scorePoint;
+        _quizTypeSelection.UpdateScore(_quizScore);
         _topInfo.UpdateScore(_quizScore);
     }
 
