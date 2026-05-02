@@ -1,0 +1,73 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f22abb7d68297ce4fb72597365b36d5d, type: 3}
+  m_Name: Jeu_video
+  m_EditorClassIdentifier: 
+  _name: "Jeu vid\xE9o"
+  _icon: {fileID: 21300000, guid: cf8357c2d2eca8049b5e4a7cdcccf9c3, type: 3}
+  _shuffleList: 1
+  _colorPalette: {fileID: 11400000, guid: 248f5dc05bc897442b6c338d3b72b9d0, type: 2}
+  Questions:
+  - Question: "Quel est le jeu vid\xE9o le plus vendu de l'histoire ?"
+    Answer: Minecraft
+    Explanation: "On a longtemps r\xE9pondu Tetris, mais c'est un pi\xE8ge : les
+      ventes de Tetris sont cumul\xE9es sur des dizaines de versions diff\xE9rentes.
+      Minecraft est le seul jeu unique \xE0 avoir d\xE9pass\xE9 les 300 millions
+      de ventes. Quant \xE0 GTA V, il n'est \"que\" deuxi\xE8me (environ 200 millions)."
+  - Question: "Quelle est la toute premi\xE8re console de jeux vid\xE9o de salon
+      \xE0 avoir \xE9t\xE9 commercialis\xE9e ?"
+    Answer: L'Odyssey
+    Explanation: "La plupart des gens r\xE9pondent l'Atari 2600 ou m\xEAme Pong.
+      Mais l'Odyssey, con\xE7ue par Ralph Baer, est sortie en 1972, soit trois ans
+      avant la version domestique de Pong d'Atari."
+  - Question: "Quel \xE9tait le nom de Mario lors de sa toute premi\xE8re apparition
+      dans un jeu vid\xE9o ?"
+    Answer: Jumpman
+    Explanation: "Il est apparu dans le jeu d'arcade Donkey Kong en 1981. Il n'\xE9tait
+      m\xEAme pas plombier \xE0 l'\xE9poque, mais charpentier ! Il est devenu \"Mario\"
+      dans le jeu suivant pour rendre hommage au propri\xE9taire des entrep\xF4ts
+      de Nintendo America, Mario Segale."
+  - Question: Quelle est la console de salon la plus vendue de l'histoire ?
+    Answer: La PlayStation 2 (PS2).
+    Explanation: "Avec plus de 155 millions d'unit\xE9s, elle tient toujours le tr\xF4ne.
+      La Nintendo Switch s'en rapproche dangereusement, mais pour l'instant, Sony
+      garde la couronne."
+  - Question: "Quelle entreprise a initialement con\xE7u le projet de la \"Play Station\"
+      avant d'en faire sa propre console ?"
+    Answer: Nintendo
+    Explanation: "\xC0 l'origine, la PlayStation devait \xEAtre un lecteur CD-ROM
+      pour la Super Nintendo. Nintendo a trahi Sony en signant avec Philips au dernier
+      moment. Furieux, Sony a d\xE9cid\xE9 d'utiliser la technologie d\xE9velopp\xE9e
+      pour lancer sa propre console."
+  - Question: "Quel est le Pok\xE9mon num\xE9ro 1 dans le Pok\xE9dex national ?"
+    Answer: Bulbizarre
+    Explanation: "Beaucoup r\xE9pondent Pikachu (parce qu'il est la star) ou Rhinof\xE9ros
+      (parce que c'est le premier \xE0 avoir \xE9t\xE9 dessin\xE9 par les d\xE9veloppeurs).
+      Mais dans l'ordre officiel du Pok\xE9dex, c'est Bulbizarre qui ouvre la marche."
+  - Question: "Quel jeu vid\xE9o d\xE9tient le record du budget de d\xE9veloppement
+      (et marketing) le plus \xE9lev\xE9 de l'histoire ?"
+    Answer: Star Citizen
+    Explanation: "Ce simulateur spatial est financ\xE9 par un crowdfunding. Son budget
+      a d\xE9pass\xE9 les 700 millions de dollars de d\xE9veloppement pur, et avec
+      le marketing et les investissements externes, il franchit la barre du milliard."
+  - Question: "Quel jeu est consid\xE9r\xE9 comme le v\xE9ritable point de d\xE9part
+      de la formule \"Souls-like\u201D ?"
+    Answer: Demon's Souls
+    Explanation: "Beaucoup pensent que tout a commenc\xE9 avec Dark Souls. Pourtant,
+      c'est Demon's Souls (sorti en 2009 sur PS3) qui a pos\xE9 toutes les bases."
+  - Question: "Quel jeu vid\xE9o a forc\xE9 son \xE9diteur \xE0 payer une amende
+      record de 520 millions de dollars au gouvernement am\xE9ricain en 2022 ?"
+    Answer: Fortnite
+    Explanation: "La FTC (Federal Trade Commission) a condamn\xE9 Epic pour avoir
+      utilis\xE9 des \"Dark Patterns\" (interfaces trompeuses) qui poussaient les
+      enfants \xE0 faire des achats involontaires et pour avoir collect\xE9 des donn\xE9es
+      de mineurs sans le consentement des parents."
