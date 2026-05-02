@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Qui_l_a_dit
   m_EditorClassIdentifier: 
   _name: Qui l'a dit ?
-  _icon: {fileID: 21300000, guid: a6f4efdc6c7ac1e4abbe3730478c6748, type: 3}
+  _icon: {fileID: 21300000, guid: 5d47796b5db923341a1db6cdd9a3d557, type: 3}
   _shuffleList: 1
   _colorPalette: {fileID: 11400000, guid: 248f5dc05bc897442b6c338d3b72b9d0, type: 2}
   Questions:
