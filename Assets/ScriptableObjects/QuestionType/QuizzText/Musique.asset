@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f22abb7d68297ce4fb72597365b36d5d, type: 3}
+  m_Name: Musique
+  m_EditorClassIdentifier: 
+  _name: Qui l'a dit ?
+  _icon: {fileID: 21300000, guid: 5d47796b5db923341a1db6cdd9a3d557, type: 3}
+  _shuffleList: 1
+  _colorPalette: {fileID: 11400000, guid: 248f5dc05bc897442b6c338d3b72b9d0, type: 2}
+  Questions:
+  - Question: a
+    Answer: a
+    Explanation: 
+  - Question: a
+    Answer: a
+    Explanation: 
+  - Question: a
+    Answer: a
+    Explanation: 
+  - Question: a
+    Answer: a
+    Explanation: 
+  - Question: a
+    Answer: a
+    Explanation: 
+  - Question: a
+    Answer: a
+    Explanation: 
+  - Question: a
+    Answer: a
+    Explanation: 
+  - Question: a
+    Answer: a
+    Explanation: 
+  - Question: a
+    Answer: a
+    Explanation: 
+  - Question: a
+    Answer: a
+    Explanation: 
