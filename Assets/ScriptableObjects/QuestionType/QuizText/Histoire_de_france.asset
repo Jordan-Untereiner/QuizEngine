@@ -12,8 +12,46 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 985df70fc71cd7b46a70a5b683328cb2, type: 3}
   m_Name: Histoire_de_france
   m_EditorClassIdentifier: 
-  _name: 
-  _icon: {fileID: 0}
+  _name: Histoire de France
+  _icon: {fileID: 21300000, guid: 0ee44cc1c67de17478f3350186de311e, type: 3}
   _shuffleList: 1
   _colorPalette: {fileID: 11400000, guid: 248f5dc05bc897442b6c338d3b72b9d0, type: 2}
-  Questions: []
+  Questions:
+  - Question: "Quel chef gaulois a \xE9t\xE9 vaincu par Jules C\xE9sar \xE0 Al\xE9sia
+      en 52 av. J.-C. ?"
+    Answer: "Vercing\xE9torix"
+    Explanation: 
+  - Question: "Qui a \xE9t\xE9 le premier roi des Francs \xE0 se faire baptiser (vers
+      496) ?"
+    Answer: Clovis
+    Explanation: 
+  - Question: "Quel empereur a \xE9t\xE9 sacr\xE9 \xE0 Aix-la-Chapelle en l'an 800
+      ?"
+    Answer: Charlemagne
+    Explanation: 
+  - Question: "Quel texte, sign\xE9 par Henri IV en 1598, a mis fin aux guerres de
+      religion ?"
+    Answer: "L'\xC9dit de Nantes"
+    Explanation: 
+  - Question: "Quel ministre c\xE9l\xE8bre a servi Louis XIII et a renforc\xE9 l'autorit\xE9
+      royale ?"
+    Answer: Le Cardinal de Richelieu
+    Explanation: 
+  - Question: "Quel \xE9v\xE9nement historique majeur a eu lieu le 14 juillet 1789
+      ?"
+    Answer: La prise de la Bastille
+    Explanation: 
+  - Question: "Quel g\xE9n\xE9ral corse est devenu Empereur des Fran\xE7ais en 1804
+      ?"
+    Answer: "Napol\xE9on Bonaparte (Napol\xE9on Ier)"
+    Explanation: 
+  - Question: "En quelle ann\xE9e a eu lieu la bataille de Waterloo, marquant la
+      fin de l'Empire ?"
+    Answer: 1815
+    Explanation: 
+  - Question: "En quelle ann\xE9e la France a-t-elle aboli la peine de mort ?"
+    Answer: 1981
+    Explanation: 
+  - Question: Quel pays a envahi la France en 1914 et en 1940 ?
+    Answer: L'Allemagne
+    Explanation: 

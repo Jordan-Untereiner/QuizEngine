@@ -12,8 +12,49 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 985df70fc71cd7b46a70a5b683328cb2, type: 3}
   m_Name: Lord_of_the_ring
   m_EditorClassIdentifier: 
-  _name: 
-  _icon: {fileID: 0}
+  _name: Seigneur des anneaux
+  _icon: {fileID: 21300000, guid: 31c0240836fff59459be46c3c0849537, type: 3}
   _shuffleList: 1
   _colorPalette: {fileID: 11400000, guid: 248f5dc05bc897442b6c338d3b72b9d0, type: 2}
-  Questions: []
+  Questions:
+  - Question: "Comment s'appelle le cr\xE9ateur de l'Anneau Unique ?"
+    Answer: "Sauron, le Seigneur des T\xE9n\xE8bres"
+    Explanation: 
+  - Question: De quelle race est Frodon, le porteur de l'Anneau ?
+    Answer: Hobbit
+    Explanation: 
+  - Question: "Quel est le nom du magicien qui guide la Communaut\xE9 au d\xE9but
+      du voyage ?"
+    Answer: Gandalf le gris
+    Explanation: 
+  - Question: "Quel est le seul endroit o\xF9 l'Anneau Unique peut \xEAtre d\xE9truit
+      ?"
+    Answer: "Les Crevasses du Destin (Cracks of Doom), au c\u0153ur de la Montagne
+      du Destin (Mont Orodruin), en plein Mordor."
+    Explanation: "L'Anneau ne peut \xEAtre d\xE9truit que l\xE0 o\xF9 il a \xE9t\xE9
+      forg\xE9."
+  - Question: "Comment s'appelle l'\xE9p\xE9e bris\xE9e d'Aragorn qui est reforg\xE9e
+      durant l'histoire ?"
+    Answer: "And\xFAril (\u201DLa flamme de l\u2019Ouest\u201D)"
+    Explanation: 
+  - Question: "Qui est la cr\xE9ature obs\xE9d\xE9e par l'Anneau qu'il appelle \"Mon
+      Pr\xE9cieux\" ?"
+    Answer: "Gollum (Sm\xE9agol)"
+    Explanation: 
+  - Question: "Quelle cr\xE9ature mill\xE9naire et gigantesque les h\xE9ros rencontrent-ils
+      dans la for\xEAt de Fangorn ?"
+    Answer: "Ent (pr\xE9cis\xE9ment les Barbebois)"
+    Explanation: 
+  - Question: "Combien y a-t-il de membres dans la Communaut\xE9 de l'Anneau au d\xE9part
+      ?"
+    Answer: 9
+    Explanation: "La communaut\xE9 comprend : 4 Hobbits, 2 Humains, 1 Elfe, 1 Nain
+      et 1 Magicien."
+  - Question: Comment se nomment les neuf serviteurs de Sauron, les cavaliers noirs
+      ?
+    Answer: "Les Nazg\xFBls"
+    Explanation: 
+  - Question: "Quel est le nom de la cit\xE9 royale du Gondor, souvent appel\xE9e
+      la \"Cit\xE9 des Rois\" ?"
+    Answer: C'est Minas Tirith (la "Tour de Garde").
+    Explanation: 
