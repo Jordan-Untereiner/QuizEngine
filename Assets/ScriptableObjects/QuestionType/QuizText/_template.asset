@@ -9,11 +9,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f22abb7d68297ce4fb72597365b36d5d, type: 3}
+  m_Script: {fileID: 11500000, guid: 985df70fc71cd7b46a70a5b683328cb2, type: 3}
   m_Name: _template
   m_EditorClassIdentifier: 
-  _name: Qui l'a dit ?
-  _icon: {fileID: 21300000, guid: 5d47796b5db923341a1db6cdd9a3d557, type: 3}
+  _name: template
+  _icon: {fileID: 0}
   _shuffleList: 1
   _colorPalette: {fileID: 11400000, guid: 248f5dc05bc897442b6c338d3b72b9d0, type: 2}
   Questions:

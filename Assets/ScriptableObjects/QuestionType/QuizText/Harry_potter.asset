@@ -9,49 +9,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f22abb7d68297ce4fb72597365b36d5d, type: 3}
+  m_Script: {fileID: 11500000, guid: 985df70fc71cd7b46a70a5b683328cb2, type: 3}
   m_Name: Harry_potter
   m_EditorClassIdentifier: 
-  _name: Harry potter
-  _icon: {fileID: 21300000, guid: 51234183ecfa86545a3e3f54364714a2, type: 3}
+  _name: 
+  _icon: {fileID: 0}
   _shuffleList: 1
   _colorPalette: {fileID: 11400000, guid: 248f5dc05bc897442b6c338d3b72b9d0, type: 2}
-  Questions:
-  - Question: Quel est le nom du premier livre de la saga ?
-    Answer: "Harry Potter \xE0 l'\xE9cole des sorciers"
-    Explanation: Harry Potter and the Philosopher's Stone en version originale
-  - Question: Comment s'appellent les trois meilleurs amis qui forment le "Trio"
-      ?
-    Answer: Harry Potter, Ron Weasley et Hermione Granger.
-    Explanation: 
-  - Question: "Comment appelle-t-on les personnes n\xE9es sans pouvoirs magiques
-      mais issues de familles de sorciers ?"
-    Answer: Cracmols
-    Explanation: 
-  - Question: "Quel est le poste occup\xE9 par Harry dans son \xE9quipe de Quidditch
-      ?"
-    Answer: Attrapeur
-    Explanation: "Son r\xF4le est de capturer le Vif d'Or."
-  - Question: "Quel sortil\xE8ge permet de repousser les D\xE9traqueurs ?"
-    Answer: Expecto Patronum
-    Explanation: 
-  - Question: "Qui est le directeur de l'\xE9cole de Poudlard pendant la majeure
-      partie de la scolarit\xE9 de Harry ?"
-    Answer: Albus Dumbledore
-    Explanation: 
-  - Question: "Comment s'appelle le village enti\xE8rement sorcier situ\xE9 pr\xE8s
-      de Poudlard ?"
-    Answer: "Pr\xE9-au-Lard"
-    Explanation: 
-  - Question: "Quel professeur enseigne les Potions durant les cinq premi\xE8res
-      ann\xE9es de Harry ?"
-    Answer: Severus Rogue
-    Explanation: 
-  - Question: "Quel est le nom du elfe de maison qui appartient initialement \xE0
-      la famille Malefoy ?"
-    Answer: Dobby
-    Explanation: 
-  - Question: "De quoi est compos\xE9 le c\u0153ur de la baguette de Harry Potter
-      ?"
-    Answer: "Plume de ph\xE9nix"
-    Explanation: 
+  Questions: []

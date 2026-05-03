@@ -9,41 +9,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f22abb7d68297ce4fb72597365b36d5d, type: 3}
+  m_Script: {fileID: 11500000, guid: 985df70fc71cd7b46a70a5b683328cb2, type: 3}
   m_Name: V_team
   m_EditorClassIdentifier: 
-  _name: V
+  _name: 
   _icon: {fileID: 0}
   _shuffleList: 1
   _colorPalette: {fileID: 11400000, guid: 248f5dc05bc897442b6c338d3b72b9d0, type: 2}
-  Questions:
-  - Question: a
-    Answer: a
-    Explanation: 
-  - Question: a
-    Answer: a
-    Explanation: 
-  - Question: a
-    Answer: a
-    Explanation: 
-  - Question: a
-    Answer: a
-    Explanation: 
-  - Question: a
-    Answer: a
-    Explanation: 
-  - Question: a
-    Answer: a
-    Explanation: 
-  - Question: a
-    Answer: a
-    Explanation: 
-  - Question: a
-    Answer: a
-    Explanation: 
-  - Question: a
-    Answer: a
-    Explanation: 
-  - Question: a
-    Answer: a
-    Explanation: 
+  Questions: []
