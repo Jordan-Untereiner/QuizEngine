@@ -259,7 +259,6 @@ MonoBehaviour:
   _icon: {fileID: 4821502698074202306}
   _background: {fileID: 7131283101358200898}
   _animator: {fileID: 633686531828353401}
-  _appear: {fileID: 7400000, guid: 88085bd3e41dfa941be8f6e4bb1a16e6, type: 2}
 --- !u!95 &633686531828353401
 Animator:
   serializedVersion: 7
@@ -347,7 +346,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Text de fou
+  m_text: V
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: ff002474cb07e7540853bd4b20482ae4, type: 2}
   m_sharedMaterial: {fileID: 3896132499837413191, guid: ff002474cb07e7540853bd4b20482ae4, type: 2}
@@ -356,7 +355,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
+    rgba: 4278190080
   m_fontColor: {r: 1, g: 1, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -374,12 +373,12 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 80
+  m_fontSize: 197.4
   m_fontSizeBase: 80
   m_fontWeight: 400
   m_enableAutoSizing: 1
   m_fontSizeMin: 20
-  m_fontSizeMax: 80
+  m_fontSizeMax: 200
   m_fontStyle: 16
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
