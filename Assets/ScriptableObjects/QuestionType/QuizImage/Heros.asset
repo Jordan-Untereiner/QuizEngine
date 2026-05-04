@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 303251459b4359e43a75781c1c8a4f5e, type: 3}
+  m_Name: Heros
+  m_EditorClassIdentifier: 
+  _name: "H\xE9ros"
+  _icon: {fileID: 21300000, guid: 7b697cd692ee8d446a264309be628741, type: 3}
+  _shuffleList: 1
+  _colorPalette: {fileID: 11400000, guid: 248f5dc05bc897442b6c338d3b72b9d0, type: 2}
+  Questions:
+  - SpriteQuestion: {fileID: 21300000, guid: 93112fdc02cd95848964a21a0199e222, type: 3}
+    Question: "De quel jeu provient ce h\xE9ros ?"
+    Answer: Apex (Horizon)
+    Explanation: 
+  - SpriteQuestion: {fileID: 21300000, guid: d681895262572f5448d901ef61658d09, type: 3}
+    Question: "De quel jeu provient ce h\xE9ros ?"
+    Answer: Genshin Impact (Barbara)
+    Explanation: 
+  - SpriteQuestion: {fileID: 21300000, guid: e34df163c366e354ead4526a87195108, type: 3}
+    Question: "De quel jeu provient ce h\xE9ros ?"
+    Answer: Hearthstone (Anduin)
+    Explanation: 
+  - SpriteQuestion: {fileID: 21300000, guid: f54845d0469cdf9439b6df4ea856b743, type: 3}
+    Question: "De quel jeu provient ce h\xE9ros ?"
+    Answer: Marvel Rivals (hawkeye)
+    Explanation: 
+  - SpriteQuestion: {fileID: 21300000, guid: a7b5c6f15a84bfc4b898ab23586bfede, type: 3}
+    Question: "De quel jeu provient ce h\xE9ros ?"
+    Answer: Overwatch 2 (Illari)
+    Explanation: 
+  - SpriteQuestion: {fileID: 21300000, guid: 058c767db56e10e4893c946e0d4097ca, type: 3}
+    Question: "De quel jeu provient ce h\xE9ros ?"
+    Answer: Predecessor (Skylar)
+    Explanation: Anciennement Paragon
+  - SpriteQuestion: {fileID: 21300000, guid: 9560604c39f01d54eabebff02dea734d, type: 3}
+    Question: "De quel jeu provient ce h\xE9ros ?"
+    Answer: Rainbox Six Siege (Denari)
+    Explanation: 
+  - SpriteQuestion: {fileID: 21300000, guid: 1dd21e0ef95e03e4cad6762df4ee9aaa, type: 3}
+    Question: "De quel jeu provient ce h\xE9ros ?"
+    Answer: Tekken (Jin)
+    Explanation: 
+  - SpriteQuestion: {fileID: 21300000, guid: e15865449f2b09c43ae2b22335917c19, type: 3}
+    Question: "De quel jeu provient ce h\xE9ros ?"
+    Answer: Valorant (Kay/o)
+    Explanation: 
+  - SpriteQuestion: {fileID: 21300000, guid: 0f406f6a03cac0d4fb6134609addeb1b, type: 3}
+    Question: "De quel jeu provient ce h\xE9ros ?"
+    Answer: Dota 2 (Balanar)
+    Explanation: 

@@ -83,8 +83,8 @@ public class RoomQuizImage : MonoBehaviour
 
     public void WrongAnswer()
     {
-        //_roomQuizTextPlayers.DisplayAnswer();
-        //_roomQuizTextPlayers.AnswerFeedback(false);
+        _roomQuizImagePlayers.DisplayAnswer();
+        _roomQuizImagePlayers.AnswerFeedback(false);
         _quizRoomController.UpdateScore(-_quizRoomController.QuizPartySelected.PointPerQuestion);
 
         _bottomCorrectWrong.SetActive(false);

@@ -99,6 +99,7 @@ public class RoomQuizImagePlayers : MonoBehaviour
         }
     }
 
+    //Appellé dans l'animation HideQuestion
     public void EndAnimationTrigger()
     {
         _waitAnim = true;

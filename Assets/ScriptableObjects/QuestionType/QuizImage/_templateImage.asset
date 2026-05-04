@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 303251459b4359e43a75781c1c8a4f5e, type: 3}
+  m_Name: _templateImage
+  m_EditorClassIdentifier: 
+  _name: 
+  _icon: {fileID: 0}
+  _shuffleList: 1
+  _colorPalette: {fileID: 11400000, guid: 248f5dc05bc897442b6c338d3b72b9d0, type: 2}
+  Questions:
+  - SpriteQuestion: {fileID: 0}
+    Question: 
+    Answer: 
+    Explanation: 
+  - SpriteQuestion: {fileID: 0}
+    Question: 
+    Answer: 
+    Explanation: 
+  - SpriteQuestion: {fileID: 0}
+    Question: 
+    Answer: 
+    Explanation: 
+  - SpriteQuestion: {fileID: 0}
+    Question: 
+    Answer: 
+    Explanation: 
+  - SpriteQuestion: {fileID: 0}
+    Question: 
+    Answer: 
+    Explanation: 
+  - SpriteQuestion: {fileID: 0}
+    Question: 
+    Answer: 
+    Explanation: 
+  - SpriteQuestion: {fileID: 0}
+    Question: 
+    Answer: 
+    Explanation: 
+  - SpriteQuestion: {fileID: 0}
+    Question: 
+    Answer: 
+    Explanation: 
+  - SpriteQuestion: {fileID: 0}
+    Question: 
+    Answer: 
+    Explanation: 
+  - SpriteQuestion: {fileID: 0}
+    Question: 
+    Answer: 
+    Explanation: 
