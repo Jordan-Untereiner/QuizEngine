@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3ece822fc13305428c94a6d95a069a7, type: 3}
   m_Name: QuizzParty_VTeam
   m_EditorClassIdentifier: 
-  _name: V Team
+  _name: V Quiz
   _startingPoint: 200
   _pointPerQuestion: 1
   _shuffleQuizType: 1
