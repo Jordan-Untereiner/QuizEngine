@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 303251459b4359e43a75781c1c8a4f5e, type: 3}
+  m_Name: Drapeaux
+  m_EditorClassIdentifier: 
+  _name: Drapeaux
+  _icon: {fileID: 21300000, guid: e7f3e034bce206b4281ab09e990c6b34, type: 3}
+  _shuffleList: 1
+  _colorPalette: {fileID: 11400000, guid: 248f5dc05bc897442b6c338d3b72b9d0, type: 2}
+  Questions:
+  - SpriteQuestion: {fileID: 21300000, guid: 43c4ec324ece26f48931ba414b0579ca, type: 3}
+    Question: De quelle pays est ce drapeau ?
+    Answer: Austalie
+    Explanation: 
+  - SpriteQuestion: {fileID: 21300000, guid: c8a537c714eca06449834e1c36594ec4, type: 3}
+    Question: De quelle pays est ce drapeau ?
+    Answer: Chypre
+    Explanation: 
+  - SpriteQuestion: {fileID: 21300000, guid: 8a3e0368f50c85b488033b967b1fea73, type: 3}
+    Question: De quelle pays est ce drapeau ?
+    Answer: "\xC9quateur"
+    Explanation: 
+  - SpriteQuestion: {fileID: 21300000, guid: 809a065ac3779e049853641cfabecc32, type: 3}
+    Question: De quelle pays est ce drapeau ?
+    Answer: "Jama\xEFque"
+    Explanation: 
+  - SpriteQuestion: {fileID: 21300000, guid: 0809389e1ebbc44448bf579a8414a957, type: 3}
+    Question: De quelle pays est ce drapeau ?
+    Answer: Kazakhstan
+    Explanation: 
+  - SpriteQuestion: {fileID: 21300000, guid: 80cdc80620b064b40b19129db23cb812, type: 3}
+    Question: De quelle pays est ce drapeau ?
+    Answer: Malaisie
+    Explanation: 
+  - SpriteQuestion: {fileID: 21300000, guid: c67010554eff8aa458437becd160024c, type: 3}
+    Question: De quelle pays est ce drapeau ?
+    Answer: Paraguay
+    Explanation: 
+  - SpriteQuestion: {fileID: 21300000, guid: 94ec5ccd466e1f648bd31f647b5b41c8, type: 3}
+    Question: De quelle pays est ce drapeau ?
+    Answer: Roumanie
+    Explanation: 
+  - SpriteQuestion: {fileID: 21300000, guid: 23e3cc95ca3c58144af764ed2e1f3175, type: 3}
+    Question: De quelle pays est ce drapeau ?
+    Answer: "Su\xE8de"
+    Explanation: 
+  - SpriteQuestion: {fileID: 21300000, guid: 1d98576a7f5cc8c4eb10eabab63c68cb, type: 3}
+    Question: De quelle pays est ce drapeau ?
+    Answer: Thailande
+    Explanation: 
