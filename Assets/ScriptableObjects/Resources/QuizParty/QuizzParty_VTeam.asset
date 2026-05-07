@@ -18,6 +18,7 @@ MonoBehaviour:
   _shuffleQuizType: 1
   _nbQuizTypeDraw: 3
   _quizBase:
+  - {fileID: 11400000, guid: 778f31763f303694a83d4bec26f9b0fb, type: 2}
   - {fileID: 11400000, guid: dce85c5335423d045b8a0c065e22d46a, type: 2}
   - {fileID: 11400000, guid: ad948d70893c2e844a3fed40b3a004bf, type: 2}
   - {fileID: 11400000, guid: 5fcc4a0c8eb3a0149b0cf49713caa8c3, type: 2}
@@ -27,6 +28,9 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 28f23b2f7be7d344fbc86225433bb799, type: 2}
   - {fileID: 11400000, guid: 0ad8d7e2139ce034a84fddd9f5c1dc7c, type: 2}
   - {fileID: 11400000, guid: 67542f57ce899874dad4a274af56fb3d, type: 2}
-  - {fileID: 11400000, guid: 778f31763f303694a83d4bec26f9b0fb, type: 2}
+  - {fileID: 11400000, guid: 5b97867f60fcecb448d025e76134aad6, type: 2}
   - {fileID: 11400000, guid: 22370de106bbe024596bfbbdf8d1bbec, type: 2}
   - {fileID: 11400000, guid: c498245b7eae62f44a60be1216fe9e2f, type: 2}
+  - {fileID: 11400000, guid: 290041f16b4e5b24799f85a7a0d01296, type: 2}
+  - {fileID: 11400000, guid: cd9a96f0e7aecef47b3b6fead755698d, type: 2}
+  - {fileID: 11400000, guid: 45ad5a07adcf32b4494709feda6f067d, type: 2}

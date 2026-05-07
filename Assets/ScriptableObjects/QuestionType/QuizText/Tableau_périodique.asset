@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 985df70fc71cd7b46a70a5b683328cb2, type: 3}
+  m_Name: "Tableau_p\xE9riodique"
+  m_EditorClassIdentifier: 
+  _name: "Tableau p\xE9riodique"
+  _icon: {fileID: 21300000, guid: bd79f3b426e9e52449d0675fe2a56663, type: 3}
+  _shuffleList: 1
+  _colorPalette: {fileID: 11400000, guid: 248f5dc05bc897442b6c338d3b72b9d0, type: 2}
+  Questions:
+  - Question: "Que repr\xE9sente le symbole chimique \u201CAu\u201D ?"
+    Answer: Or
+    Explanation: 
+  - Question: "Que repr\xE9sente le symbole chimique \u201CZn\u201D ?"
+    Answer: Zinc
+    Explanation: 
+  - Question: "Que repr\xE9sente le symbole chimique \u201CN\u201D ?"
+    Answer: Azote
+    Explanation: 
+  - Question: "Que repr\xE9sente le symbole chimique \u201CRa\u201D ?"
+    Answer: Radium
+    Explanation: 
+  - Question: "Que repr\xE9sente le symbole chimique \u201CSi\u201D ?"
+    Answer: Silicium
+    Explanation: 
+  - Question: "Que repr\xE9sente le symbole chimique \u201CHe\u201D ?"
+    Answer: "H\xE9lium"
+    Explanation: 
+  - Question: "Que repr\xE9sente le symbole chimique \u201CNi\u201D ?"
+    Answer: Nickel
+    Explanation: 
+  - Question: "Que repr\xE9sente le symbole chimique \u201CCa\u201D ?"
+    Answer: Calcium
+    Explanation: 
+  - Question: "Que repr\xE9sente le symbole chimique \u201CTi\u201D ?"
+    Answer: Titan
+    Explanation: 
+  - Question: "Que repr\xE9sente le symbole chimique \u201CU\u201D ?"
+    Answer: Uranium
+    Explanation: 
