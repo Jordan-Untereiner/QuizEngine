@@ -30,6 +30,7 @@ public class QuizRoomController : MonoBehaviour
     [Header("Quiz Rooms")]
     [SerializeField] private RoomQuizText _roomQuizText;
     [SerializeField] private RoomQuizImage _roomQuizImage;
+    [SerializeField] private RoomQuizTop _roomQuizTop;
 
 
     [HideInInspector] public List<QuizBase> QuizTypeList = new List<QuizBase>();
@@ -113,6 +114,9 @@ public class QuizRoomController : MonoBehaviour
                 break;
             case QuizImage quizImage:
                 _roomQuizImage.SetUpQuiz(quizImage);
+                break;
+                case QuizTop quizTop:
+                _roomQuizTop.SetUpQuiz(quizTop);
                 break;
         }
     }
