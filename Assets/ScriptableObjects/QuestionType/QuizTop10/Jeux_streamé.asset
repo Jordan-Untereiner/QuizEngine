@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ebf90b4181af4374f81b79a496757e49, type: 3}
+  m_Name: "Jeux_stream\xE9"
+  m_EditorClassIdentifier: 
+  _name: "Top 10 des jeux stream\xE9"
+  _icon: {fileID: 21300000, guid: 6266e44f3eb748c4f92a590c90cc0393, type: 3}
+  _shuffleList: 0
+  _colorPalette: {fileID: 11400000, guid: 248f5dc05bc897442b6c338d3b72b9d0, type: 2}
+  _question: "Top 10 des jeux stream\xE9 (heures de visionnage)"
+  _maxError: 5
+  _choices:
+  - League of Legends (58 milliards)
+  - Grand Theft Auto V (25 milliards)
+  - Fortnite (21 milliards)
+  - Counter-Strike (16 milliards)
+  - Minecraft (14 milliards)
+  - Dota 2 (12 milliards)
+  - Valorant (8 milliards)
+  - World of Warcraft (7 milliards)
+  - Apex Legends (6 milliards)
+  - 'Call of Duty: Warzone (5 milliards)'

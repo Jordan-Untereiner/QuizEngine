@@ -18,7 +18,6 @@ MonoBehaviour:
   _shuffleQuizType: 0
   _nbQuizTypeDraw: 3
   _quizBase:
-  - {fileID: 11400000, guid: 0258823be26d7114fb54fb3bfddb096c, type: 2}
   - {fileID: 11400000, guid: 778f31763f303694a83d4bec26f9b0fb, type: 2}
   - {fileID: 11400000, guid: dce85c5335423d045b8a0c065e22d46a, type: 2}
   - {fileID: 11400000, guid: ad948d70893c2e844a3fed40b3a004bf, type: 2}
@@ -35,3 +34,14 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 290041f16b4e5b24799f85a7a0d01296, type: 2}
   - {fileID: 11400000, guid: cd9a96f0e7aecef47b3b6fead755698d, type: 2}
   - {fileID: 11400000, guid: 45ad5a07adcf32b4494709feda6f067d, type: 2}
+  - {fileID: 11400000, guid: 5942c61b2d689614ab68014edc22aba2, type: 2}
+  - {fileID: 11400000, guid: aa7271f0a37b72748bb95b2dfba557f8, type: 2}
+  - {fileID: 11400000, guid: f719e6a91ea67c9409ac864f060a6fa9, type: 2}
+  - {fileID: 11400000, guid: 307495f2dd5b5f649a7fccbe55c86a12, type: 2}
+  - {fileID: 11400000, guid: 98d73b26c53e61c40bf2f864d300046d, type: 2}
+  - {fileID: 11400000, guid: acf299f4398e6894ab69c1518f842a6b, type: 2}
+  - {fileID: 11400000, guid: 90e49c3437b6f204a976b65f48474b3f, type: 2}
+  - {fileID: 11400000, guid: 979c679563303ae4cadbf3dfa780e36a, type: 2}
+  - {fileID: 11400000, guid: c5e74cac205cde14a94d918c87a0aada, type: 2}
+  - {fileID: 11400000, guid: f57b0d3e263026448a23a13a22c9ae4f, type: 2}
+  - {fileID: 11400000, guid: 562307db62418484a88d5073d5be1ddb, type: 2}

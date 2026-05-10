@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ebf90b4181af4374f81b79a496757e49, type: 3}
+  m_Name: Series_Netflix
+  m_EditorClassIdentifier: 
+  _name: "Top 10 des s\xE9ries Netflix"
+  _icon: {fileID: 21300000, guid: dfc784558a1f5ff4598c50bf683dbb69, type: 3}
+  _shuffleList: 0
+  _colorPalette: {fileID: 11400000, guid: 248f5dc05bc897442b6c338d3b72b9d0, type: 2}
+  _question: "Top 10 des s\xE9ries Netflix les plus visionn\xE9es de tous les temps"
+  _maxError: 5
+  _choices:
+  - Squid Game (265 millions)
+  - Mercredi (252 millions)
+  - Stranger Things (140 millions)
+  - Dahmer (115 millions)
+  - La Chronique des Bridgerton (113 millions)
+  - Le Jeu de la Dame (112 millions)
+  - The Night Agent (98 millions)
+  - "Double Pi\xE8ge (98 millions)"
+  - Lupin (99 millions)
+  - La Casa de Papel (99 millions)

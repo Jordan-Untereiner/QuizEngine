@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ebf90b4181af4374f81b79a496757e49, type: 3}
+  m_Name: Glaces
+  m_EditorClassIdentifier: 
+  _name: Top 10 des saveurs de glace
+  _icon: {fileID: 21300000, guid: 0fe0e1ec87f0e134eb04196209d52db4, type: 3}
+  _shuffleList: 0
+  _colorPalette: {fileID: 11400000, guid: 248f5dc05bc897442b6c338d3b72b9d0, type: 2}
+  _question: Top 10 des saveurs de glace les plus vendues
+  _maxError: 5
+  _choices:
+  - "Vanille (Environ 30 % des parts de march\xE9)"
+  - Chocolat
+  - Fraise
+  - Cookies & Cream
+  - "Caramel au beurre sal\xE9"
+  - Pistache
+  - Menthe-Chocolat
+  - "Pralin\xE9 / Noix de p\xE9can"
+  - "Caf\xE9"
+  - Mangue (Sorbet)
