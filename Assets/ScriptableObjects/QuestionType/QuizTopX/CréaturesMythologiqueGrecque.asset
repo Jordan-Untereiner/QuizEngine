@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: "Cr\xE9aturesMythologiqueGrecque"
   m_EditorClassIdentifier: 
   _name: "Les cr\xE9atures mythologique grecque"
-  _icon: {fileID: 0}
+  _icon: {fileID: 21300000, guid: 988411c5704f45849a30a6719b6cd5b2, type: 3}
   _shuffleList: 0
   _colorPalette: {fileID: 11400000, guid: 248f5dc05bc897442b6c338d3b72b9d0, type: 2}
   _question: "Les cr\xE9atures mythologique grecque"

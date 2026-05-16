@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: MarqueDeLuxe
   m_EditorClassIdentifier: 
   _name: "Les marques majeures de luxe fran\xE7aise"
-  _icon: {fileID: 0}
+  _icon: {fileID: 21300000, guid: ec88a1b4888d0df4fa0e4c61c7bacce5, type: 3}
   _shuffleList: 0
   _colorPalette: {fileID: 11400000, guid: 248f5dc05bc897442b6c338d3b72b9d0, type: 2}
   _question: "Les marques majeures de luxe fran\xE7aise"
