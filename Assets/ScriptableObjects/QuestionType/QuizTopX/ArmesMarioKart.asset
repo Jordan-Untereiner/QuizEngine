@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ebf90b4181af4374f81b79a496757e49, type: 3}
+  m_Name: ArmesMarioKart
+  m_EditorClassIdentifier: 
+  _name: Les objets de Mario Kart 8 Deluxe
+  _icon: {fileID: 21300000, guid: 102da6f1366fbda4c80e1ec250d896fb, type: 3}
+  _shuffleList: 0
+  _colorPalette: {fileID: 11400000, guid: 248f5dc05bc897442b6c338d3b72b9d0, type: 2}
+  _question: Les objets de Mario Kart 8 Deluxe
+  _maxError: 5
+  _choices:
+  - Banane
+  - Carapace Verte
+  - Carapace Rouge
+  - Carapace Bleue
+  - Bob-omb
+  - Champignon
+  - Triple Champignon
+  - "Champignon Dor\xE9"
+  - "\xC9toile"
+  - Bill Ball (Bullet Bill)
+  - Bloups (Poulpe)
+  - "\xC9clair"
+  - Plante Piranha
+  - Fleur de Feu
+  - Fleur Boomerang
+  - Super Klaxon
+  - Grand Huit
+  - "Pi\xE8ce"
+  - Plume
+  - "Fant\xF4me"
+  - "Bo\xEEte \xE0 super objets"

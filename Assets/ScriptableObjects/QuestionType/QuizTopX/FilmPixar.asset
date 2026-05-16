@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ebf90b4181af4374f81b79a496757e49, type: 3}
+  m_Name: FilmPixar
+  m_EditorClassIdentifier: 
+  _name: Films d'animation Pixar
+  _icon: {fileID: 21300000, guid: c6513674ab8088c4c9fcbcdac1cdab8e, type: 3}
+  _shuffleList: 0
+  _colorPalette: {fileID: 11400000, guid: 248f5dc05bc897442b6c338d3b72b9d0, type: 2}
+  _question: Les films d'animation du studio Pixar
+  _maxError: 5
+  _choices:
+  - Toy Story
+  - Toy Story 2
+  - Toy Story 3
+  - Toy Story 4
+  - 1001 Pattes
+  - Monstres et Cie
+  - Le Monde de Nemo
+  - Les Indestructibles
+  - Les Indestructibles 2
+  - Cars
+  - Cars 2
+  - Cars 3
+  - Ratatouille
+  - WALL-E
+  - "L\xE0-haut"
+  - Rebelle
+  - Monstres Academy
+  - Vice-versa
+  - Vice-versa 2
+  - Le Voyage d'Arlo
+  - Le Monde de Dory
+  - Coco
+  - En avant
+  - Soul
+  - Luca
+  - Alerte rouge
+  - "Buzz l'\xC9clair"
+  - "\xC9l\xE9mentaire"

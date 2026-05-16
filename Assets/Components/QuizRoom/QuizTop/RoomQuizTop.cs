@@ -14,12 +14,14 @@ public class RoomQuizTop : MonoBehaviour
     [Header("Quiz Top")]
     [SerializeField] private GameObject _viewQuizTop;
     [SerializeField] private TMP_Text _questionQuizTop;
-    [SerializeField] private Transform _questionContent;
+    [SerializeField] private RectTransform _questionContentTop10;
+    [SerializeField] private RectTransform _questionContentTopX;
     [SerializeField] private QuizTopElement _quizTopElement;
     [SerializeField] private TMP_Text _errorText;
     [SerializeField] private GameObject _bottomError;
     [SerializeField] private GameObject _bottomEndQuiz;
 
+    private RectTransform _content;
     private int _remainingError;
     private int _totalAnswers;
     private int _answerFinded = 0;
@@ -31,11 +33,14 @@ public class RoomQuizTop : MonoBehaviour
         _remainingError = quizTop.MaxError;
         _totalAnswers = quizTop.Choices.Count;
 
+        _content = quizTop.Choices.Count > 10 ? _questionContentTopX : _questionContentTop10;
+
         UpdateErrorText();
         _viewQuizTop.SetActive(true);
 
         _headerPlayers.Bind(quizTop);
         _headerPlayers.UpdateProgression(_answerFinded - 1, _totalAnswers);
+        _quizTopPlayers.UpdateLifePointsText(-(_totalAnswers - _answerFinded));
 
         Reset();
         SetChoice(quizTop);
@@ -55,7 +60,7 @@ public class RoomQuizTop : MonoBehaviour
     {
         foreach (string answer in quizTop.Choices)
         {
-            QuizTopElement newQuizTopElement = Instantiate(_quizTopElement, _questionContent);
+            QuizTopElement newQuizTopElement = Instantiate(_quizTopElement, _content);
             newQuizTopElement.SetAnswer(answer, quizTop.Choices.IndexOf(answer));
 
             newQuizTopElement.Button.onClick.AddListener(() => CorrectAnswer(newQuizTopElement.Index));
@@ -85,6 +90,7 @@ public class RoomQuizTop : MonoBehaviour
         _quizTopPlayers.CorrectAnswer(index);
 
         _answerFinded++;
+        _quizTopPlayers.UpdateLifePointsText(-(_totalAnswers - _answerFinded));
         _headerPlayers.UpdateProgression(_answerFinded - 1, _totalAnswers);
 
         if (_answerFinded == _totalAnswers)
@@ -98,8 +104,6 @@ public class RoomQuizTop : MonoBehaviour
     {
         _remainingError--;
         UpdateErrorText();
-
-        _quizRoomController.UpdateScore(-_quizRoomController.QuizPartySelected.PointPerQuestion);
 
         if (_remainingError == 0)
         {
@@ -129,6 +133,8 @@ public class RoomQuizTop : MonoBehaviour
 
     public void EndQuiz()
     {
+        _quizRoomController.UpdateScore(-(_totalAnswers - _answerFinded));
+        _quizTopPlayers.Clear();
         StartCoroutine(EndQuizAnim());
     }
 

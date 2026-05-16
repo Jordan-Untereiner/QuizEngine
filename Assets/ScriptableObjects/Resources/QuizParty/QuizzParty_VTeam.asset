@@ -15,7 +15,7 @@ MonoBehaviour:
   _name: V Quiz
   _startingPoint: 200
   _pointPerQuestion: 1
-  _shuffleQuizType: 0
+  _shuffleQuizType: 1
   _nbQuizTypeDraw: 3
   _quizBase:
   - {fileID: 11400000, guid: 778f31763f303694a83d4bec26f9b0fb, type: 2}
@@ -45,3 +45,9 @@ MonoBehaviour:
   - {fileID: 11400000, guid: c5e74cac205cde14a94d918c87a0aada, type: 2}
   - {fileID: 11400000, guid: f57b0d3e263026448a23a13a22c9ae4f, type: 2}
   - {fileID: 11400000, guid: 562307db62418484a88d5073d5be1ddb, type: 2}
+  - {fileID: 11400000, guid: c2cf125090112c54da50199de8dcdedb, type: 2}
+  - {fileID: 11400000, guid: a3722cd6f5aeba249a1b4f8f26fc1015, type: 2}
+  - {fileID: 11400000, guid: d562d40b205ca654da34202501be9b73, type: 2}
+  - {fileID: 11400000, guid: 88e6cc7b2e33df845af5f03aad655441, type: 2}
+  - {fileID: 11400000, guid: 753c368cdcc38694fb51f0c731a52804, type: 2}
+  - {fileID: 11400000, guid: b5826f7745d0b1e44ac4a5277ec7eb18, type: 2}
