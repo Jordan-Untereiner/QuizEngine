@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ebf90b4181af4374f81b79a496757e49, type: 3}
+  m_Name: MarqueDeLuxe
+  m_EditorClassIdentifier: 
+  _name: "Les marques majeures de luxe fran\xE7aise"
+  _icon: {fileID: 0}
+  _shuffleList: 0
+  _colorPalette: {fileID: 11400000, guid: 248f5dc05bc897442b6c338d3b72b9d0, type: 2}
+  _question: "Les marques majeures de luxe fran\xE7aise"
+  _maxError: 5
+  _choices:
+  - Louis Vuitton
+  - Chanel
+  - Dior
+  - "Herm\xE8s"
+  - Yves Saint Laurent
+  - Givenchy
+  - Balenciaga
+  - Celine
+  - Cartier
+  - Van Cleef & Arpels
+  - Boucheron
+  - Chaumet
+  - Balmain
+  - Lanvin
+  - Jean Paul Gaultier
+  - "Chlo\xE9"
