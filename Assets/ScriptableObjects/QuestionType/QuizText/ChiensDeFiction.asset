@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 985df70fc71cd7b46a70a5b683328cb2, type: 3}
+  m_Name: ChiensDeFiction
+  m_EditorClassIdentifier: 
+  _name: Chien s de fiction
+  _icon: {fileID: 21300000, guid: 2322e61ecf8854f489a8313cc449ec5f, type: 3}
+  _shuffleList: 1
+  _colorPalette: {fileID: 11400000, guid: 248f5dc05bc897442b6c338d3b72b9d0, type: 2}
+  Questions:
+  - Question: "Quel d\xE9tective est au centre du roman Le Chien des Baskerville
+      ?"
+    Answer: Sherlock Holmes
+    Explanation: 
+  - Question: "Quel saint-bernard au nom artistique est le h\xE9ros d\u2019une s\xE9rie
+      de films o\xF9 le chien entre dans la vie de la famille Newton ?"
+    Answer: Beethoven
+    Explanation: 
+  - Question: "De quelle mythologie provient le chien Cerb\xE8re qui garde l\u2019entr\xE9e
+      des Enfers ?"
+    Answer: Grecque
+    Explanation: 
+  - Question: Quelle est la race de Milou, le chien du reporter de BD Tintin ?
+    Answer: Fox-Terrier
+    Explanation: 
+  - Question: "Comment est nomm\xE9 le chien stupide dans l\u2019univers de la BD
+      Lucky Luke"
+    Answer: Rantanplan
+    Explanation: 
+  - Question: "Dans quel roman le chien Toto accompagne sa ma\xEEtresse dans un long
+      voyage ?"
+    Answer: Le magicien d'Oz
+    Explanation: 
+  - Question: "Qui a \xE9crit le roman Belle et S\xE9bastien mettant en avant un
+      enfant et une chienne des Pyr\xE9n\xE9es ?"
+    Answer: "C\xE9cile Aubry"
+    Explanation: 
+  - Question: "Quel h\xE9ros d\u2019une saga cin\xE9matographique d\xE9but\xE9e en
+      2014 d\xE9cime de nombreux gangsters pour se venger de l\u2019assassinat de
+      son chien ?"
+    Answer: Jhon Wick
+    Explanation: 
+  - Question: "Dans l\u2019univers de Disney, comment s\u2019appelle le fils de Dingo,
+      chien anthropomorphe et meilleur ami de Mickey ?"
+    Answer: Max
+    Explanation: 
+  - Question: "Quel est le nom de ce grand chien rouge, personnage de livres pour
+      la jeunesse, de s\xE9ries anim\xE9es et de films ?"
+    Answer: Clifford
+    Explanation: 

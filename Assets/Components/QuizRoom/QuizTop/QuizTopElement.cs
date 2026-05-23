@@ -12,6 +12,7 @@ public class QuizTopElement : MonoBehaviour
     [SerializeField] private Material _backgroundColorWrong;
     [SerializeField] private Animator _animator;
     [SerializeField] private GameObject _masterHide;
+    [SerializeField] private AudioManager _moveSound;
 
     private bool _isRevealed;
     public bool Revealed
@@ -35,7 +36,7 @@ public class QuizTopElement : MonoBehaviour
     {
         _animator.SetTrigger("Display");
 
-        if(isMaster)
+        if (isMaster)
         {
             _masterHide.gameObject.SetActive(false);
         }
@@ -58,5 +59,10 @@ public class QuizTopElement : MonoBehaviour
     public void HideAnswer()
     {
         _animator.SetTrigger("Hide");
+    }
+
+    public void Movesound()
+    {
+        _moveSound.PlaySound();
     }
 }

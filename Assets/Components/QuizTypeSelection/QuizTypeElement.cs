@@ -15,6 +15,9 @@ public class QuizTypeElement : MonoBehaviour
     private string _appearTrigger = "Appear";
     private string _hideTrigger = "Hide";
 
+    [SerializeField] private AudioManager _moveSound;
+    [SerializeField] private AudioManager _whooshSound;
+
     private int _quizIndex;
     public int QuizIndex { get { return _quizIndex; } }
 
@@ -91,6 +94,8 @@ public class QuizTypeElement : MonoBehaviour
 
         yield return new WaitForSeconds(0.5f);
 
+        _whooshSound.PlaySound();
+
         while (elapsed < duration)
         {
             elapsed += Time.deltaTime;
@@ -121,6 +126,12 @@ public class QuizTypeElement : MonoBehaviour
             target.localPosition = Vector3.Lerp(centerPos, exitPos, t);
             yield return null;
         }
+    }
+
+    public void PlayMoveSound()
+    {
+        if (!_isMaster)
+            _moveSound.PlaySound();
     }
 
     private void OnDestroy()

@@ -24,6 +24,7 @@ public class QuizTypeSelectionPlayer : MonoBehaviour
     [SerializeField] private string _hideTrigger;
     [SerializeField] private string _quizTitleTrigger;
     [SerializeField] private TMP_Text _selectedQuizName;
+    [SerializeField] private AudioManager _tickSound;
 
     private List<QuizTypeElement> _quizTypeElementList = new List<QuizTypeElement>();
     public List<QuizTypeElement> QuizTypeElementList
@@ -80,6 +81,9 @@ public class QuizTypeSelectionPlayer : MonoBehaviour
     //Appeler dans l'anim d'apparition
     public void UpdateScoreAnim()
     {
+        if(_newScore == _oldestScore)
+            return;
+
         if (_scoreCoroutine != null) StopCoroutine(_scoreCoroutine);
 
         _scoreCoroutine = StartCoroutine(ScoreRollRoutine(_newScore));
@@ -99,6 +103,8 @@ public class QuizTypeSelectionPlayer : MonoBehaviour
             _oldestScore = (int)Mathf.Lerp(oldestScore, newScore, t);
 
             _quizScoreText.text = $"{_oldestScore}<sprite name=heart>";
+
+            _tickSound.PlaySound();
 
             yield return null;
         }

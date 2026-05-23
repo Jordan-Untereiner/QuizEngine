@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 985df70fc71cd7b46a70a5b683328cb2, type: 3}
+  m_Name: "SeriesFran\xE7aise"
+  m_EditorClassIdentifier: 
+  _name: "S\xE9ries fran\xE7aise"
+  _icon: {fileID: 21300000, guid: de38f52f5775cfd46ab627f222e23678, type: 3}
+  _shuffleList: 1
+  _colorPalette: {fileID: 11400000, guid: 248f5dc05bc897442b6c338d3b72b9d0, type: 2}
+  Questions:
+  - Question: "Quel est le nom de famille de Jos\xE9phine, interpr\xE9t\xE9e par
+      Mimie Mathy, dans la s\xE9rie Jos\xE9phine ange gardien ?"
+    Answer: Delamarre
+    Explanation: 
+  - Question: "Quel est le personnage principal de la s\xE9rie Kaamelott incarn\xE9
+      par Alexandre Astier ?"
+    Answer: Roi Arthur
+    Explanation: 
+  - Question: "Quel duo d\u2019humoristes retrouve-t-on dans la s\xE9rie t\xE9l\xE9
+      H lanc\xE9e en 1998 ?"
+    Answer: Eric et Ramzy
+    Explanation: 
+  - Question: "Quel grand acteur fran\xE7ais interpr\xE8te Philippe Rickwaert dans
+      la s\xE9rie politique Baron Noir ?"
+    Answer: Kad Merad
+    Explanation: 
+  - Question: "Quel couvre-chef est embl\xE9matique du personnage principal de la
+      s\xE9rie Capitaine Marleau ?"
+    Answer: Une chapka
+    Explanation: 
+  - Question: "Quelles enqu\xEAtes m\xE8nent \u201CLes Invisibles\u201D dans la s\xE9rie
+      fran\xE7aise du m\xEAme nom ?"
+    Answer: "Les corps sans identit\xE9"
+    Explanation: 
+  - Question: "En quelle ann\xE9e la s\xE9rie Julie Lescaut, avec V\xE9ronique Genest,
+      a-t-elle \xE9t\xE9 diffus\xE9e pour la premi\xE8re fois \xE0 la t\xE9l\xE9vision
+      fran\xE7aise ?"
+    Answer: 1992
+    Explanation: 
+  - Question: "Dans la s\xE9rie 'Dix pour cent', quel est le m\xE9tier principal
+      des personnages centraux comme Andr\xE9a, Mathias ou Gabriel ?"
+    Answer: Agent artistiques d'acteurs
+    Explanation: 
+  - Question: "Quel service de renseignement fran\xE7ais est au c\u0153ur de l'intrigue
+      de la s\xE9rie 'Le Bureau des l\xE9gendes' ?"
+    Answer: La DGSE
+    Explanation: "Direction g\xE9n\xE9rale de la s\xE9curit\xE9 ext\xE9rieure"
+  - Question: "Quelle ville du sud de la France a servi de d\xE9cor principal \xE0
+      la s\xE9rie historique de France 3 'Plus belle la vie' pendant 18 ans ?"
+    Answer: Marseille
+    Explanation: 

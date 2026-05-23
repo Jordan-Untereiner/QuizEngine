@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 303251459b4359e43a75781c1c8a4f5e, type: 3}
+  m_Name: CodeDeLaRoute
+  m_EditorClassIdentifier: 
+  _name: Code de la route
+  _icon: {fileID: 21300000, guid: b75586867ab7ac04c8da82e08241a45b, type: 3}
+  _shuffleList: 1
+  _colorPalette: {fileID: 11400000, guid: 248f5dc05bc897442b6c338d3b72b9d0, type: 2}
+  Questions:
+  - SpriteQuestion: {fileID: 21300000, guid: f0177343e96680d449582367097ef0b5, type: 3}
+    Question: "Je roule plus vite que la voiture \xE0 ma gauche. Je peux la d\xE9passer
+      par la droite. Vrai ou faux ?"
+    Answer: Faux
+    Explanation: 
+  - SpriteQuestion: {fileID: 21300000, guid: 51ec054ac5fee0b4086ce33694e1edb6, type: 3}
+    Question: "Que sert \xE0 indiquer la balise pr\xE9sente sur cette photo ?"
+    Answer: Un obstacle
+    Explanation: 
+  - SpriteQuestion: {fileID: 21300000, guid: 88a6c89186044594fb0f8b1dcedabc75, type: 3}
+    Question: Quelle est la vitesse maximale d'un jeune conducteur avec 1 an de permis
+      de conduire sur cette voie ?
+    Answer: 90 km/h
+    Explanation: "Sur les voies rapides s\xE9par\xE9es par un terre-plein central,
+      la vitesse est limit\xE9e \xE0 100 km/h pour un jeune conducteur, au lieu de
+      110 pour un automobiliste classique. Sur cette route, la vitesse est limit\xE9e
+      \xE0 90km/h et s'applique \xE0 tous les conducteurs, sauf les 3,5 t qui sont
+      limit\xE9s \xE0 80 km/h."
+  - SpriteQuestion: {fileID: 21300000, guid: 65b9196e53290e44bacc517d959aa198, type: 3}
+    Question: "\xC0 l'arriv\xE9e sur cette intersection, j\u2019ai une bonne visibilit\xE9,
+      je marque un temps d\u2019arr\xEAt. Vrai ou faux ?"
+    Answer: Faux
+    Explanation: "\xC0 cette intersection, le panneau indique un c\xE9dez-le-passage
+      aussi visible via le marquage au sol. L\u2019arr\xEAt n\u2019est donc pas obligatoire,
+      \xE0 condition d'avoir une bonne visibilit\xE9."
+  - SpriteQuestion: {fileID: 21300000, guid: 32cb3f28f484832409bb27f5d0f9660d, type: 3}
+    Question: "Une place de parking entour\xE9e d\u2019une ligne pointill\xE9e bleue
+      est une zone payante. Vrai ou faux ?"
+    Answer: Faux
+    Explanation: "Il s\u2019agit d\u2019une place avec disque de stationnement."
+  - SpriteQuestion: {fileID: 21300000, guid: fd661fbe1f59b0b4b82bf4a275f83f5b, type: 3}
+    Question: "Quel panneau poss\xE8de un sens vraiment diff\xE9rent des autres ?"
+    Answer: Panneau B
+    Explanation: "Alors que les autres panneaux indiquent une zone de rencontre avec
+      des pi\xE9tons, le panneau rond rouge indique une zone interdite aux pi\xE9tons.  "
+  - SpriteQuestion: {fileID: 21300000, guid: 7b2f28968ff8d5f46841103eb5569d3a, type: 3}
+    Question: "Quelle information correspond \xE0 ce panneau ?"
+    Answer: "Acc\xE8s interdit aux cyclomoteurs"
+    Explanation: "Ce panneau indique le d\xE9but d'une route \xE0 acc\xE8s r\xE9glement\xE9
+      o\xF9 l'acc\xE8s y est interdit aux cyclomoteurs."
+  - SpriteQuestion: {fileID: 21300000, guid: 6edaee65d088707419ec8a86ee4d3bec, type: 3}
+    Question: Quelle est la signification de ce panneau ?
+    Answer: Point de vue
+    Explanation: 
+  - SpriteQuestion: {fileID: 21300000, guid: 17b1064cffc34534cb1dfb7ee0ddf01a, type: 3}
+    Question: "Quel nom d\xE9signe un carrefour o\xF9 vous tournez en passant devant
+      le v\xE9hicule qui fait face ?"
+    Answer: "Carrefour \xE0 l'indon\xE9sienne"
+    Explanation: 
+  - SpriteQuestion: {fileID: 21300000, guid: 952464ce16ad3bd408b3715b4ecac0e0, type: 3}
+    Question: "Si ce voyant s\u2019allume, quel est le probl\xE8me ?"
+    Answer: Disques de frein
+    Explanation: 

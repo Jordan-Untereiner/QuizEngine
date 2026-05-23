@@ -9,6 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8278232942172536808}
+  - component: {fileID: 1723384665670090651}
   m_Layer: 5
   m_Name: Wrong
   m_TagString: Untagged
@@ -37,6 +38,20 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1723384665670090651
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 810001741486982469}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b61f249ffa9b2774b87e4e7d260a3467, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  interactionSound: {fileID: 8300000, guid: aee8a159d7267f74581f68c052dca922, type: 3}
+  volumeMultiplier: 1
 --- !u!1 &831732199307368181
 GameObject:
   m_ObjectHideFlags: 0
@@ -196,6 +211,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7777298633273451271}
+  - component: {fileID: 375522711743877119}
   m_Layer: 5
   m_Name: Correct
   m_TagString: Untagged
@@ -224,6 +240,20 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &375522711743877119
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2994475964999693195}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b61f249ffa9b2774b87e4e7d260a3467, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  interactionSound: {fileID: 8300000, guid: 1d3f85f3691c5b540b89e01a3bf5391e, type: 3}
+  volumeMultiplier: 1
 --- !u!1 &3267007249386316211
 GameObject:
   m_ObjectHideFlags: 0
@@ -356,6 +386,8 @@ MonoBehaviour:
   _correctColor: {fileID: 2100000, guid: 93657596491cbb947b6f5e5b14c314d8, type: 2}
   _wrongColor: {fileID: 2100000, guid: a8839214a4a02ce4599bcceb6a70ce9e, type: 2}
   _animator: {fileID: 134075979027110430}
+  _correctSound: {fileID: 375522711743877119}
+  _wrongSound: {fileID: 1723384665670090651}
 --- !u!95 &134075979027110430
 Animator:
   serializedVersion: 7
