@@ -47,6 +47,9 @@ public class RoomQuizTop : MonoBehaviour
 
         _quizTopPlayers.DisplayView();
         _quizTopPlayers.SetChoice(quizTop);
+
+        _bottomError.SetActive(true);
+        _bottomEndQuiz.SetActive(false);
     }
 
     private void Reset()
