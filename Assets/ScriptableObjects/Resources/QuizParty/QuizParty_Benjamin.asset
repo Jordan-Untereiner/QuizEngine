@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f3ece822fc13305428c94a6d95a069a7, type: 3}
+  m_Name: QuizParty_Benjamin
+  m_EditorClassIdentifier: 
+  _name: Benjaminz
+  _startingPoint: 200
+  _pointPerQuestion: 1
+  _shuffleQuizType: 1
+  _nbQuizTypeDraw: 3
+  _quizBase:
+  - {fileID: 11400000, guid: 2049f97c1eb425e42b732efa52f03c63, type: 2}
+  - {fileID: 11400000, guid: 28f23b2f7be7d344fbc86225433bb799, type: 2}
+  - {fileID: 11400000, guid: 0ad8d7e2139ce034a84fddd9f5c1dc7c, type: 2}
+  - {fileID: 11400000, guid: 67542f57ce899874dad4a274af56fb3d, type: 2}
+  - {fileID: 11400000, guid: 290041f16b4e5b24799f85a7a0d01296, type: 2}
+  - {fileID: 11400000, guid: aa7271f0a37b72748bb95b2dfba557f8, type: 2}
+  - {fileID: 11400000, guid: 979c679563303ae4cadbf3dfa780e36a, type: 2}
+  - {fileID: 11400000, guid: b5826f7745d0b1e44ac4a5277ec7eb18, type: 2}
+  - {fileID: 11400000, guid: 30ae13f8b8c46154281b3476f3128382, type: 2}
+  - {fileID: 11400000, guid: 795170d668b4d684f8dafe57b43ed895, type: 2}
